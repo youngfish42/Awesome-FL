@@ -165,6 +165,7 @@ Papers of federated learning in Nature(and its sub-journals), Cell, Science(and 
 
 |Title                                                           |    Venue                    |    Year    |    Materials|
 | ------------------------------------------------------------ | --------------------- | ---- | ------------------------------------------------------------ |
+| PP-GWAS: Privacy Preserving Multi-Site Genome-wide Association Studies | Nat. Commun. | 2025 | [[PUB](https://www.nature.com/articles/s41467-025-66771-z)] [[PDF](https://arxiv.org/abs/2410.08122)] [[CODE](https://github.com/mdppml/PP-GWAS)] |
 | Towards compute-efficient Byzantine-robust federated learning with fully homomorphic encryption | Nat. Mach. Intell. | 2025 | [[PUB](https://www.nature.com/articles/s42256-025-01107-6)] [[PDF](https://arxiv.org/abs/2408.06197)] [[CODE](https://github.com/siyang-jiang/Lancelot)] |
 | Incentivizing inclusive contributions in model sharing markets | Nat. Commun. | 2025 | [[PUB](https://www.nature.com/articles/s41467-025-62959-5)] [[CODE](https://github.com/19dx/iPFL)] |
 | FedECA: federated external control arms for causal inference with time-to-event data in distributed settings | Nat. Commun. | 2025 | [[PUB](https://www.nature.com/articles/s41467-025-62525-z)] [[CODE](https://github.com/owkin/fedeca)] |
