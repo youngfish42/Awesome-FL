@@ -239,8 +239,48 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 ### 2026
 
+#### IJCAI
+
+- Beyond Client Clustering: Fine-Grained Preference Alignment in Federated RLHF via Self-Evolving Routing. [[PUB](https://doi.org/10.24963/ijcai.2026/552)]
+- Bridging Inter-View and Client Heterogeneity: Federated Multi-View Clustering Under Non-IID Data. [[PUB](https://doi.org/10.24963/ijcai.2026/551)] [[CODE](https://github.com/JiazhenWang-0522/H2-FedMVC)]
+- Can Quantum Federated Learning Withstand Circuit-Level Backdoors?. [[PUB](https://doi.org/10.24963/ijcai.2026/518)]
+- CE-VFAL: A Novel Framework for Communication-Efficient Vertical Federated Adversarial Learning. [[PUB](https://doi.org/10.24963/ijcai.2026/79)]
+- CoFL: Consensus Driven Human-AI Collaborative Federated Learning. [[PUB](https://doi.org/10.24963/ijcai.2026/397)] [[CODE](https://github.com/huaiguang233/CoFL)]
+- Communication-Efficient Federated Video Human Activity Recognition via Discriminative Subspace Discovery. [[PUB](https://doi.org/10.24963/ijcai.2026/189)]
+- DASFL: Dynamic Adaptive Split Federated Learning for Heterogeneous Clients. [[PUB](https://doi.org/10.24963/ijcai.2026/499)]
+- FedAMB: Adaptive Modality Balancing for Dominance-Robust Multimodal Federated Distillation. [[PUB](https://doi.org/10.24963/ijcai.2026/482)]
+- FedCARE: Federated Unlearning with Conflict-Aware Projection and Relearning-Resistant Recovery. [[PUB](https://doi.org/10.24963/ijcai.2026/621)] [[CODE](https://github.com/thechosenchu/FedCARE)]
+- FedCIGAR: A Personalized Reconstruction Approach for Federated Graph-Level Anomaly Detection. [[PUB](https://doi.org/10.24963/ijcai.2026/366)]
+- FedENC: Federated Adaptive CLIP Model via Energy Alignment and Neural Collapse. [[PUB](https://doi.org/10.24963/ijcai.2026/208)] [[CODE](https://github.com/AIPMLab/FedENC)]
+- FedEvoQ: Evolutionary Diversity Probing for Data-Quality-Aware Federated Aggregation. [[PUB](https://doi.org/10.24963/ijcai.2026/563)]
+- FedFINFO: A General Full-Informativeness Federated Graph Learning from Open Cross-Domain Data. [[PUB](https://doi.org/10.24963/ijcai.2026/594)]
+- FedGLoRA: Grassmann-Manifold Federated Learning via Dual LoRA for Large EEG Models. [[PUB](https://doi.org/10.24963/ijcai.2026/398)]
+- FediLoRA: Practical Federated Fine-Tuning of Foundation Models Under Missing-Modality Constraints. [[PUB](https://doi.org/10.24963/ijcai.2026/775)] [[CODE](https://github.com/gotobcn8/FediLoRA)]
+- FedUP: One-Shot Federated Unlearning via Centroid-Guided Plug-in Filters. [[PUB](https://doi.org/10.24963/ijcai.2026/520)] [[CODE](https://github.com/suows/FedUP-code)]
+- FedUP: Uncertainty-Aware Personalized Federated Learning via Probabilistic Prototypes. [[PUB](https://doi.org/10.24963/ijcai.2026/171)]
+- Harmonizing Federated Heterogeneous Optimization via Adaptive Objective Rectification. [[PUB](https://doi.org/10.24963/ijcai.2026/441)]
+- One-Shot Federated Class-Incremental Learning for Medical Imaging via Variational Feature Transfer. [[PUB](https://doi.org/10.24963/ijcai.2026/747)]
+- Proactive Federated Unlearning: Sensitivity-Guided Sparse Adaptation on Key Layers. [[PUB](https://doi.org/10.24963/ijcai.2026/494)]
+- Revisiting Hypernetwork in Model Heterogeneous Personalized Federated Learning. [[PUB](https://doi.org/10.24963/ijcai.2026/589)] [[CODE](https://github.com/DangDang1895/MH-pFL)]
+- Robust Federated Hyperspectral Image Clustering. [[PUB](https://doi.org/10.24963/ijcai.2026/579)]
+- SDFLoRA: Selective Decoupled Federated LoRA for Privacy-preserving Fine-tuning with Heterogeneous Clients. [[PUB](https://doi.org/10.24963/ijcai.2026/533)]
+- Single-Round Clustered Federated Learning via Data Collaboration Analysis for Non-IID Data. [[PUB](https://doi.org/10.24963/ijcai.2026/541)] [[CODE](https://github.com/soutasuga/DC-CFL)]
+- Sparsification Under Siege: Dual-Level Defense Against Poisoning in Communication-Efficient Federated Learning. [[PUB](https://doi.org/10.24963/ijcai.2026/73)]
+- Sparsity in Federated Learning: A Survey. [[PUB](https://doi.org/10.24963/ijcai.2026/884)]
+- Approximation Algorithms for the Shapley Value: Taxonomy and Properties. [[PUB](https://doi.org/10.24963/ijcai.2026/874)]
+- CoDG-Net: Structure-Guided Style Diffusion and Collaborative Learning to Mitigate Catastrophic Forgetting in Medical Image Domain Generalization. [[PUB](https://doi.org/10.24963/ijcai.2026/181)] [[CODE](https://github.com/wangprocess/CoDG-Net)]
+
 #### AAAI
 
+- A Unified Convergence Analysis for Semi-Decentralized Learning: Sampled-to-Sampled vs. Sampled-to-All Communication. [[PUB](https://doi.org/10.1609/aaai.v40i30.39705)]
+- Anti-adversarial Learning: Desensitizing Prompts for Large Language Model. [[PUB](https://doi.org/10.1609/aaai.v40i38.40447)]
+- Bayesian Network Structural Consensus via Greedy Min-Cut Analysis. [[PUB](https://doi.org/10.1609/aaai.v40i43.41000)]
+- Decentralized Online Convex Optimization with Unknown Feedback Delays. [[PUB](https://doi.org/10.1609/aaai.v40i30.39688)]
+- Enhanced Privacy Leakage from Noise-Perturbed Gradients via Gradient-Guided Conditional Diffusion Models. [[PUB](https://doi.org/10.1609/aaai.v40i10.37743)]
+- Group Fair Matchings Using Convex Cost Functions. [[PUB](https://doi.org/10.1609/aaai.v40i20.38768)]
+- MartDE: A Privacy-Preserving and Cost-Efficient Evaluation Framework for Data Marketplaces. [[PUB](https://doi.org/10.1609/aaai.v40i42.40889)]
+- Resilience in Ambient Multi-Agent LLMs via Decentralized Bio-Autonomic Control and Immune-Inspired Anomaly Detection. [[PUB](https://doi.org/10.1609/aaai.v40i44.41065)]
+- S-D-RSM: Stochastic Distributed Regularized Splitting Method for Large-Scale Convex Optimization Problems. [[PUB](https://doi.org/10.1609/aaai.v40i31.39841)]
 - A Unified Self-Regulating Training Framework for Federated Deep Reinforcement Learning. [[PUB](https://doi.org/10.1609/aaai.v40i32.39946)]
 - Bi-level Personalization for Federated Foundation Models: A Task-vector Aggregation Approach. [[PUB](https://doi.org/10.1609/aaai.v40i33.39991)]
 - BIQ: Bisection Interval Quantization for Communication-efficient Federated Learning. [[PUB](https://doi.org/10.1609/aaai.v40i25.39259)]
@@ -364,6 +404,8 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### AI
 
+- Mitigating data reconstruction attacks in federated learning: Conditions, bounds, and theoretical guarantees. [[PUB](https://doi.org/10.1016/j.artint.2026.104641)]
+- Towards efficient federated recommendation with discrete graph convolutional network. [[PUB](https://doi.org/10.1016/j.artint.2026.104607)]
 - Disentangling data distribution for optimal and communication-efficient federated learning. [[PUB](https://doi.org/10.1016/j.artint.2025.104455)]
 - Federated neural nonparametric point processes. [[PUB](https://doi.org/10.1016/j.artint.2025.104454)]
 
@@ -371,6 +413,7 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### IJCAI
 
+- Model Rake: A Defense Against Stealing Attacks in Split Learning. [[PUB](https://doi.org/10.24963/ijcai.2025/779)]
 - Exploiting Label Skewness for Spiking Neural Networks in Federated Learning. [[PUB](https://www.ijcai.org/proceedings/2025/767)]
 - FedHAN: A Cache-Based Semi-Asynchronous Federated Learning Framework Defending Against Poisoning Attacks in Heterogeneous Clients. [[PUB](https://www.ijcai.org/proceedings/2025/379)]
 - Heterogeneous Federated Learning with Scalable Server Mixture-of-Experts. [[PUB](https://www.ijcai.org/proceedings/2025/610)]
@@ -423,6 +466,10 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### AISTATS
 
+- Analyzing the Role of Permutation Invariance in Linear Mode Connectivity. [[PUB](https://proceedings.mlr.press/v258/zhan25a.html)]
+- Data Reconstruction Attacks and Defenses: A Systematic Evaluation. [[PUB](https://proceedings.mlr.press/v258/liu25b.html)]
+- Revisiting LocalSGD and SCAFFOLD: Improved Rates and Missing Analysis. [[PUB](https://proceedings.mlr.press/v258/luo25c.html)]
+- Some Targets Are Harder to Identify than Others: Quantifying the Target-dependent Membership Leakage. [[PUB](https://proceedings.mlr.press/v258/azize25a.html)]
 - Optimising Clinical Federated Learning through Mode Connectivity-based Model Aggregation. [[PUB](https://proceedings.mlr.press/v258/thakur25a.html)] [[CODE](https://github.com/AnshThakur/FedMode)]
 - FedBaF: Federated Learning Aggregation Biased by a Foundation Model. [[PUB](https://proceedings.mlr.press/v258/park25b.html)]
 - Global Group Fairness in Federated Learning via Function Tracking. [[PUB](https://proceedings.mlr.press/v258/rychener25a.html)] [[CODE](https://github.com/yvesrychener/Fair-FL)]
@@ -444,6 +491,13 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### AAAI
 
+- AI-Driven Personalized Fall Prevention for Older Adults. [[PUB](https://doi.org/10.1609/aaai.v39i28.35342)]
+- An Efficient and Accurate Dynamic Sparse Training Framework Based on Parameter-Freezing. [[PUB](https://doi.org/10.1609/aaai.v39i17.34019)]
+- Channel Merging: Preserving Specialization for Merged Experts. [[PUB](https://doi.org/10.1609/aaai.v39i21.34405)]
+- Co-Dream: Collaborative Dream Synthesis over Decentralized Models. [[PUB](https://doi.org/10.1609/aaai.v39i19.34258)]
+- Mjölnir: Breaking the Shield of Perturbation-Protected Gradients via Adaptive Diffusion. [[PUB](https://doi.org/10.1609/aaai.v39i25.34829)]
+- On the Robustness of Distributed Machine Learning Against Transfer Attacks. [[PUB](https://doi.org/10.1609/aaai.v39i15.33688)] [[CODE](https://github.com/RUB-InfSec/distributed_learning_robustness)]
+- Scalable and Trustworthy Learning in Heterogeneous Networks. [[PUB](https://doi.org/10.1609/aaai.v39i27.35110)]
 - Learning Together Securely: Prototype-Based Federated Multi-Modal Hashing for Safe and Efficient Multi-Modal Retrieval. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/34475)]
 - Single-Loop Federated Actor-Critic across Heterogeneous Environments. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/34469)]
 - Improving Federated Domain Generalization Through Dynamical Weights Calculated from Data Influences on Global Model Update. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/34468)]
@@ -557,12 +611,19 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 - The Dynamic Duo of Collaborative Masking and Target for Advanced Masked Autoencoder Learning. [[PUB](https://doi.org/10.1609/aaai.v39i18.34145)]
 - Towards Efficient Collaboration via Graph Modeling in Reinforcement Learning. [[PUB](https://doi.org/10.1609/aaai.v39i16.33813)]
 
+#### ALT
+
+- Near-Optimal Rates for O(1)-Smooth DP-SCO with a Single Epoch and Large Batches. [[PUB](https://proceedings.mlr.press/v272/choquette-choo25a.html)]
+
 ### 2024
 
 #### alt
 - Optimal Regret Bounds for Collaborative Learning in Bandits. [[PUB](https://proceedings.mlr.press/v237/shidani24a.html)]
 #### IJCAI
 
+- Budget Feasible Mechanisms: A Survey. [[PUB](https://doi.org/10.24963/ijcai.2024/899)]
+- Trustworthy Machine Learning under Imperfect Data. [[PUB](https://doi.org/10.24963/ijcai.2024/978)]
+- On Mitigating the Utility-Loss in Differentially Private Learning: A New Perspective by a Geometrically Inspired Kernel Approach (Abstract Reprint). [[PUB](https://doi.org/10.24963/ijcai.2024/952)]
 - Federated Multi-View Clustering via Tensor Factorization. [[PUB](https://www.ijcai.org/proceedings/2024/438)]
 - Efficient Federated Multi-View Clustering with Integrated Matrix Factorization and K-Means. [[PUB](https://www.ijcai.org/proceedings/2024/439)]
 - LG-FGAD: An Effective Federated Graph Anomaly Detection Framework. [[PUB](https://www.ijcai.org/proceedings/2024/416)]
@@ -605,6 +666,10 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### AISTATS
 
+- Communication Compression for Byzantine Robust Learning: New Efficient Algorithms and Improved Rates. [[PUB](https://proceedings.mlr.press/v238/rammal24a.html)] [[CODE](https://github.com/nikosimus/cc-for-br-learning)]
+- Efficient Conformal Prediction under Data Heterogeneity. [[PUB](https://proceedings.mlr.press/v238/plassier24a.html)]
+- EM for Mixture of Linear Regression with Clustered Data. [[PUB](https://proceedings.mlr.press/v238/reisizadeh24a.html)]
+- Minimax Excess Risk of First-Order Methods for Statistical Learning with Data-Dependent Oracles. [[PUB](https://proceedings.mlr.press/v238/scaman24a.html)]
 - BOBA: Byzantine-Robust Federated Learning with Label Skewness. [[PUB](https://proceedings.mlr.press/v238/bao24a.html)] [[PDF](https://arxiv.org/abs/2208.12932)] [[CODE](https://github.com/baowenxuan/BOBA)]
 - Federated Linear Contextual Bandits with Heterogeneous Clients. [[PUB](https://proceedings.mlr.press/v238/blaser24a.html)] [[PDF](https://arxiv.org/abs/2403.00116)] [[CODE](https://github.com/blaserethan/HetoFedBandit)]
 - Federated Experiment Design under Distributed Differential Privacy. [[PUB](https://proceedings.mlr.press/v238/chen24c.html)] [[PDF](https://arxiv.org/abs/2311.04375)] [[CODE](https://drive.google.com/file/d/1ugYQQEIOwqc1oH8cUe6rf1mV91c-cF_g/view?usp=drive_link)]
@@ -628,6 +693,9 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### AAAI
 
+- Adaptive Discovering and Merging for Incremental Novel Class Discovery. [[PUB](https://doi.org/10.1609/aaai.v38i10.29006)]
+- Revisiting Gradient Pruning: A Dual Realization for Defending against Gradient Attacks. [[PUB](https://doi.org/10.1609/aaai.v38i6.28460)]
+- Frequency Oracle for Sensitive Data Monitoring (Student Abstract). [[PUB](https://doi.org/10.1609/aaai.v38i21.30507)]
 - FedMut: Generalized Federated Learning via Stochastic Mutation. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/29146)]
 - Federated Partial Label Learning with Local-Adaptive Augmentation and Regularization. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/29562)] [[PAGE](https://underline.io/lecture/93915-federated-partial-label-learning-with-local-adaptive-augmentation-and-regularization)]
 - No Prejudice! Fair Federated Graph Neural Networks for Personalized Recommendation. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/28950)] [[PAGE](https://underline.io/lecture/93775-no-prejudice-fair-federated-graph-neural-networks-for-personalized-recommendation)] [[PDF](https://arxiv.org/abs/2312.10080)] [[CODE](https://github.com/nimeshagrawal/F2PGNN-AAAI24)]
@@ -715,11 +783,14 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### AI
 
+- Privacy preserving solution of DCOPs by mediation. [[PUB](https://doi.org/10.1016/j.artint.2023.103916)]
 - Privacy-preserving graph convolution network for federated item recommendation. [[PUB](https://www.sciencedirect.com/science/article/abs/pii/S000437022300142X)]
 - Transfer learning for collaborative recommendation with biased and unbiased data. [[PUB](https://doi.org/10.1016/j.artint.2023.103992)]
 
 #### AAAI
 
+- Dropout Is NOT All You Need to Prevent Gradient Leakage. [[PUB](https://doi.org/10.1609/aaai.v37i8.26163)] [[CODE](https://github.com/dai-sy-group/dropoutinversionattack)]
+- Multimodal Deep Generative Models for Remote Medical Applications. [[PUB](https://doi.org/10.1609/aaai.v37i13.26924)]
 - Win-Win: A Privacy-Preserving Federated Framework for Dual-Target Cross-Domain Recommendation. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/25531)]
 - Untargeted Attack against Federated Recommendation Systems via Poisonous Item Embeddings and the Defense. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/25611)] [[PDF](https://arxiv.org/abs/2212.05399)] [[CODE](https://github.com/yflyl613/fedrec)]
 - Incentive-Boosted Federated Crowdsourcing. [[PUB](https://ojs.aaai.org/index.php/AAAI/article/view/25744)] [[PDF](https://arxiv.org/abs/2211.14439)]
@@ -774,6 +845,10 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### IJCAI
 
+- Fedstellar: A Platform for Training Models in a Privacy-preserving and Decentralized Fashion. [[PUB](https://doi.org/10.24963/ijcai.2023/838)]
+- Game-theoretic Mechanisms for Eliciting Accurate Information. [[PUB](https://doi.org/10.24963/ijcai.2023/740)]
+- Modeling with Homophily Driven Heterogeneous Data in Gossip Learning. [[PUB](https://doi.org/10.24963/ijcai.2023/416)]
+- Reducing Communication for Split Learning by Randomized Top-k Sparsification. [[PUB](https://doi.org/10.24963/ijcai.2023/519)]
 - FedSampling: A Better Sampling Strategy for Federated Learning. [[PUB](https://www.ijcai.org/proceedings/2023/462)] [[PDF](https://arxiv.org/abs/2306.14245)] [[CODE](https://github.com/taoqi98/FedSampling)]
 - HyperFed: Hyperbolic Prototypes Exploration with Consistent Aggregation for Non-IID Data in Federated Learning. [[PUB](https://www.ijcai.org/proceedings/2023/440)] [[PDF](https://arxiv.org/abs/2307.14384)]
 - FedOBD: Opportunistic Block Dropout for Efficiently Training Large-scale Neural Networks through Federated Learning. [[PUB](https://www.ijcai.org/proceedings/2023/394)] [[PDF](https://arxiv.org/abs/2208.05174)] [[CODE](https://github.com/cyyever/distributed_learning_simulator)]
@@ -808,6 +883,11 @@ Federated Learning papers accepted by top AI(Artificial Intelligence) conference
 
 #### AISTATS
 
+- Can 5th Generation Local Training Methods Support Client Sampling? Yes!. [[PUB](https://proceedings.mlr.press/v206/grudzien23a.html)]
+- Distributed Offline Policy Optimization Over Batch Data. [[PUB](https://proceedings.mlr.press/v206/shen23b.html)]
+- Reconstructing Training Data from Model Gradient, Provably. [[PUB](https://proceedings.mlr.press/v206/wang23g.html)]
+- Refined Convergence and Topology Learning for Decentralized SGD with Heterogeneous Data. [[PUB](https://proceedings.mlr.press/v206/le-bars23a.html)]
+- Smoothly Giving up: Robustness for Simple Models. [[PUB](https://proceedings.mlr.press/v206/sypherd23a.html)]
 - The communication cost of security and privacy in federated frequency estimation. [[PUB](https://proceedings.mlr.press/v206/chen23e.html)] [[CODE](https://colab.research.google.com/drive/1A3sp42a4RKswxjCOBAXlfUxBzL5IF431?usp=share_link)]
 - Efficient and Light-Weight Federated Learning via Asynchronous Distributed Dropout. [[PUB](https://proceedings.mlr.press/v206/dun23a.html)] [[CODE](https://github.com/dunchen/AsyncDrop__Release)]
 - Federated Learning under Distributed Concept Drift. [[PUB](https://proceedings.mlr.press/v206/jothimurugesan23a.html)] [[CODE](https://github.com/microsoft/FedDrift)]
@@ -1089,6 +1169,27 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### ICLR
 
+- Co-LoRA: Collaborative Model Personalization on Heterogeneous Multi-Modal Clients. [[PUB](https://openreview.net/pdf?id=0g5Dk4Qfh0)] [[CODE](https://github.com/snumprlab/fedmosaic)]
+- DAVE: A VLM Vision Encoder for Document Understanding and Web Agents. [[PUB](https://openreview.net/pdf?id=kgk0NqjsoW)]
+- Defending against Backdoor Attacks via Module Switching. [[PUB](https://openreview.net/pdf?id=ieCOL2YAqv)]
+- DES-LOC: Desynced Low Communication Adaptive Optimizers for Foundation Models. [[PUB](https://openreview.net/pdf?id=6N2qFixxYZ)]
+- Discovering Novel LLM Experts via Task-Capability Coevolution. [[PUB](https://openreview.net/pdf?id=efNINVs2So)] [[CODE](https://github.com/sakanaai/ac-dc)]
+- Enough is as good as a feast: A Comprehensive Analysis of How Reinforcement Learning Mitigates Task Conflicts in LLMs. [[PUB](https://openreview.net/pdf?id=N4l4Jp50R4)]
+- Ghost in the Cloud: Your Geo-Distributed Large Language Models Training is Easily Manipulated. [[PUB](https://openreview.net/pdf?id=FwnmQnVc7g)]
+- Gradient-Sign Masking for Task Vector Transport Across Pre-Trained Models. [[PUB](https://openreview.net/pdf?id=CQnpxZNMvT)] [[CODE](https://github.com/fillo-rinaldi/GradFix)]
+- LCA: Local Classifier Alignment for Continual Learning. [[PUB](https://openreview.net/pdf?id=3uINmRldVW)]
+- LEGACY: A Lightweight Dynamic Gradient Compression Strategy for Distributed Deep Learning. [[PUB](https://openreview.net/pdf?id=DsBYEO3B8O)] [[CODE](https://github.com/LEGACY-compression/LEGACY)]
+- Mapping Post-Training Forgetting in Language Models at Scale. [[PUB](https://openreview.net/pdf?id=qCIg2WGudx)]
+- MASS: MoErging through Adaptive Subspace Selection. [[PUB](https://openreview.net/pdf?id=CRBt6DNaBE)] [[CODE](https://github.com/crisostomi/mass)]
+- MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates. [[PUB](https://openreview.net/pdf?id=5yPP238v4c)]
+- On The Surprising Effectiveness of a Single Global Merging in Decentralized Learning. [[PUB](https://openreview.net/pdf?id=zrFnwRHuQo)]
+- Privacy-Protected Causal Survival Analysis Under Distribution Shift. [[PUB](https://openreview.net/pdf?id=aTxnsFFO7t)]
+- Proving the Limited Scalability of Centralized Distributed Optimization via a New Lower Bound Construction. [[PUB](https://openreview.net/pdf?id=0KXI6lDM9C)]
+- Ringleader ASGD: The First Asynchronous SGD with Optimal Time Complexity under Data Heterogeneity. [[PUB](https://openreview.net/pdf?id=5wqTal0EuC)]
+- Robust Fine-tuning of Vision-Language-Action Robot Policies via Parameter Merging. [[PUB](https://openreview.net/pdf?id=uWJwQ5SZoM)]
+- Tighter Performance Theory of FedExProx. [[PUB](https://openreview.net/pdf?id=PHsFWKJhGv)]
+- Understanding the Robustness of Distributed Self-Supervised Learning Frameworks Against Non-IID Data. [[PUB](https://openreview.net/pdf?id=c3yt5VSZPQ)]
+- WSM: Decay-Free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training. [[PUB](https://openreview.net/pdf?id=HhThhjKyfw)]
 - A Federated Generalized Expectation-Maximization Algorithm for Mixture Models with an Unknown Number of Components. [[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c40daf14d7a6469e65116507c21faeb7-Abstract-Conference.html)]
 - A Near-Optimal Best-of-Both-Worlds Algorithm for Federated Bandits. [[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d0b2eda0386f477ab14d7e181e16c899-Abstract-Conference.html)]
 - A Unified Federated Framework for Trajectory Data Preparation via LLMs. [[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/eec7337731aff5cf1e42284e0ed8bb2c-Abstract-Conference.html)]
@@ -1163,8 +1264,17 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 - Tug-of-War No More: Harmonizing Accuracy and Robustness in Vision-Language Models via Stability-Aware Task Vector Merging. [[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/24e8eafb034379149cc75f682b0cf424-Abstract-Conference.html)]
 - VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models. [[PUB](https://proceedings.iclr.cc/paper_files/paper/2026/hash/44c55f6e79c6cd2150c551bc471be3a9-Abstract-Conference.html)]
 
+#### COLT
+
+- Can SGD Select Good Fishermen? Local Convergence under Self-Selection Biases (Extended Abstract). [[PUB](https://proceedings.mlr.press/v336/kalavasis26a.html)]
+
 #### Machine Learning
 
+- FedHybrid-ViT: A Federated-Hybrid Framework for Generalizable Deepfake Detection on Heterogeneous Data. [[PUB](https://doi.org/10.1007/s10994-026-07171-2)]
+- FedXAI: Federated Medical Imaging with Intrinsic Explainability and Differentially Private Explanation Auditing. [[PUB](https://doi.org/10.1007/s10994-026-07191-y)]
+- Joint Privacy and Ownership Protection for Federated Medical Imaging Models. [[PUB](https://doi.org/10.1007/s10994-026-07203-x)]
+- MMT: Achieving Exact Federated Unlearning with Improved Post-unlearning Performance. [[PUB](https://doi.org/10.1007/s10994-026-07117-8)]
+- DeNAV: Decentralized Self-Supervised Learning with a Training Navigator. [[PUB](https://doi.org/10.1007/s10994-025-06965-0)]
 - Explainable Federated Learning for Trustworthy Thoracic Disease Detection Under Non-IID Data Distributions. [[PUB](https://doi.org/10.1007/s10994-026-07174-z)]
 - Faster Adaptive Momentum-Based Federated Methods for Distributed Composition Optimization. [[PUB](https://doi.org/10.1007/s10994-025-06968-x)]
 - FDGReID: Federated Domain Generalization for Person Re-identification. [[PUB](https://doi.org/10.1007/s10994-025-06974-z)]
@@ -1186,6 +1296,15 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### TPAMI
 
+- Aligning Condensed Graph via Hashing: A New Insight for Federated Graph Learning. [[PUB](https://doi.org/10.1109/TPAMI.2026.3711847)]
+- BRFedTD: A Novel Framework for Federated Reinforcement Learning With Byzantine-Resilient Policy Evaluation. [[PUB](https://doi.org/10.1109/TPAMI.2026.3713184)]
+- Decentralized Federated Learning by Partial Message Exchange. [[PUB](https://doi.org/10.1109/TPAMI.2026.3722165)]
+- Factor-Assisted Federated Learning for Personalized Optimization With Heterogeneous Data. [[PUB](https://doi.org/10.1109/TPAMI.2026.3712213)]
+- FedAdOb: Privacy-Preserving Federated Deep Learning With Adaptive Obfuscation. [[PUB](https://doi.org/10.1109/TPAMI.2026.3715766)]
+- Robust Personalized Federated Continual Learning via Explainable Multi-Granularity Prompt. [[PUB](https://doi.org/10.1109/TPAMI.2026.3711828)]
+- A Unified Masked Jigsaw Puzzle Framework for Vision and Language Models. [[PUB](https://doi.org/10.1109/TPAMI.2025.3621246)]
+- BlindU: Blind Machine Unlearning Without Revealing Erasing Data. [[PUB](https://doi.org/10.1109/TPAMI.2026.3654093)]
+- Improving Model Fusion by Training-Time Neuron Alignment With Fixed Neuron Anchors. [[PUB](https://doi.org/10.1109/TPAMI.2025.3624314)]
 - A Bayesian Framework for Clustered Federated Learning. [[PUB](https://doi.org/10.1109/TPAMI.2025.3637562)]
 - A Personalized and Privacy-Preserving Federated Transformer Framework for Multilingual Sentiment Analysis. [[PUB](https://doi.org/10.1109/TPAMI.2026.3663617)]
 - Adaptive Batch Size Time Evolving Stochastic Gradient Descent for Federated Learning. [[PUB](https://doi.org/10.1109/TPAMI.2025.3610169)]
@@ -1214,6 +1333,22 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### NeurIPS
 
+- A Unified Analysis of Stochastic Gradient Descent with Arbitrary Data Permutations and Beyond. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/36d373e4aabf0ba9b6fa65b0133cdafa-Abstract-Conference.html)]
+- Bi-Directional Communication-Efficient Stochastic FL via Remote Source Generation. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/3ac049a04e3933fb47ce1b6574fd20be-Abstract-Conference.html)]
+- Can MLLMs Absorb Math Reasoning Abilities from LLMs as Free Lunch?. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/bdcdf38389d7fcefc73c4c3720217155-Abstract-Conference.html)]
+- Fantastic Features and Where to Find Them: A Probing Method to combine Features from Multiple Foundation Models. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/81b00efcbc755bd0b8dc6c0d15e9d0b1-Abstract-Conference.html)] [[CODE](https://github.com/bramtoula/combo)]
+- FlexOLMo: Open Language Models for Flexible Data Use. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/f2621bfa8b39cd3c5a361273aa7ec4db-Abstract-Conference.html)] [[CODE](https://github.com/allenai/FlexOlmo)]
+- FlyLoRA: Boosting Task Decoupling and Parameter Efficiency via Implicit Rank-Wise Mixture-of-Experts. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/0f234479d4be0102b6a9ec5ebf75e881-Abstract-Conference.html)] [[CODE](https://github.com/gfyddha/FlyLoRA)]
+- Learning to Specialize: Joint Gating-Expert Training for Adaptive MoEs in Decentralized Settings. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/03bb44eceb94537ee2e2f00a8dca60b1-Abstract-Conference.html)]
+- MergeBench: A Benchmark for Merging Domain-Specialized LLMs. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/91f7f71cb04699f387dc863da42a1fe3-Abstract-Datasets_and_Benchmarks_Track.html)] [[CODE](https://github.com/uiuctml/mergebench)]
+- PREAMBLE: Private and Efficient Aggregation via Block Sparse Vectors. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/1d3c1c0bade7b2b1974d3120ab6232b0-Abstract-Conference.html)]
+- PubSub-VFL: Towards Efficient Two-Party Split Learning in Heterogeneous Environments via Publisher/Subscriber Architecture. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/9b2b65fcab2183002a883c515051bb6e-Abstract-Conference.html)]
+- Robust Estimation Under Heterogeneous Corruption Rates. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/99fc8bc48b917c301a80cb74d91c0c06-Abstract-Conference.html)]
+- Sketched Adaptive Distributed Deep Learning: A Sharp Convergence Analysis. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/308224aa2da89a3b4257d95b8b2be634-Abstract-Conference.html)]
+- StreamBP: Memory-Efficient Exact Backpropagation for Long Sequence Training of LLMs. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/f092c84221d73387a6a5dd7517c500a5-Abstract-Conference.html)] [[CODE](https://github.com/Ledzy/StreamBP)]
+- Tabula: A Tabular Self-Supervised Foundation Model for Single-Cell Transcriptomics. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/95d590995a8722259c61e094b62b25ac-Abstract-Conference.html)]
+- Tight High-Probability Bounds for Nonconvex Heavy-Tailed Scenario under Weaker Assumptions. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/20037a80f7bfa75a83147424827e4ed9-Abstract-Conference.html)]
+- Train with Perturbation, Infer after Merging: A Two-Stage Framework for Continual Learning. [[PUB](https://papers.nips.cc/paper_files/paper/2025/hash/908b3e443a15f1d664f691fdc4303e71-Abstract-Conference.html)] [[CODE](https://github.com/qhmiao/P-M-for-Continual-Learning)]
 - A Fair Federated Learning Method for Handling Client Participation Probability Inconsistencies in Heterogeneous Environments. [[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/dcc0ac74ac8b95dc1939804acce0317d-Abstract-Conference.html)]
 - A Reinforcement Learning-based Bidding Strategy for Data Consumers in Auction-based Federated Learning. [[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/76ee49ee4ad128d57282d99d6f2d4947-Abstract-Conference.html)]
 - Accelerated Vertical Federated Adversarial Learning through Decoupling Layer-Wise Dependencies. [[PUB](http://papers.nips.cc/paper_files/paper/2025/hash/d8ace30c68b085556ccce04ed4ae4ebb-Abstract-Conference.html)]
@@ -1326,6 +1461,7 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### JMLR
 
+- Accelerated Gradient Tracking over Time-varying Graphs for Decentralized Optimization. [[PUB](https://jmlr.org/papers/v25/21-0475.html)]
 - Adaptive Client Sampling in Federated Learning via Online Learning with Bandit Feedback. [[PUB](https://jmlr.org/papers/v26/24-0385.html)]
 - Client Selection for Federated Policy Optimization with Environment Heterogeneity. [[PUB](https://jmlr.org/papers/v26/24-0233.html)]
 - FedHB: Hierarchical Bayesian Federated Learning. [[PUB](https://jmlr.org/papers/v26/23-1350.html)]
@@ -1334,6 +1470,7 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 - Collaborative likelihood-ratio estimation over graphs. [[PUB](https://jmlr.org/papers/v26/24-0565.html)]
 
 #### machine learning
+- Breaking domain barriers: mixture of experts for cross-domain fake news detection. [[PUB](https://doi.org/10.1007/s10994-025-06827-9)]
 - Auction-based incentive mechanism with personalized privacy protection in federated learning. [[PUB](https://doi.org/10.1007/s10994-025-06836-8)]
 - DP-FedSecure: a secure and efficient federated learning scheme based on adaptive differential privacy. [[PUB](https://doi.org/10.1007/s10994-025-06888-w)]
 - Efficient federated unlearning under plausible deniability. [[PUB](https://doi.org/10.1007/s10994-024-06685-x)] [[CODE](https://github.com/Ayush-Umu/Federated-Unlearning-under-Plausible-Deniability)]
@@ -1347,6 +1484,8 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 - Multi-modal co-learning for Earth observation: enhancing single-modality models via modality collaboration. [[PUB](https://doi.org/10.1007/s10994-025-06903-0)]
 #### UAI
 
+- An Optimal Algorithm for Strongly Convex Min-Min Optimization. [[PUB](https://proceedings.mlr.press/v286/kovalev25a.html)]
+- Scaling Probabilistic Circuits via Data Partitioning. [[PUB](https://proceedings.mlr.press/v286/seng25a.html)] [[CODE](https://github.com/J0nasSeng/federated-spn)]
 - Near-Optimal Regret Bounds for Federated Multi-armed Bandits with Fully Distributed Communication. [[PUB](https://proceedings.mlr.press/v286/zhang25f.html)]
 - FALCON: Adaptive Cross-Domain APT Attack Investigation with Federated Causal Learning. [[PUB](https://proceedings.mlr.press/v286/tang25a.html)]
 - FeDCM: Federated Learning of Deep Causal Generative Models. [[PUB](https://proceedings.mlr.press/v286/rahman25a.html)]
@@ -1360,6 +1499,13 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### ICML
 
+- CALM: Consensus-Aware Localized Merging for Multi-Task Learning. [[PUB](https://proceedings.mlr.press/v267/yan25d.html)] [[CODE](https://github.com/yankd22/calm)]
+- Distributed Event-Based Learning via ADMM. [[PUB](https://proceedings.mlr.press/v267/er25a.html)] [[CODE](https://github.com/guner-dilsad-er/Distributed-Event-Based-ADMM)]
+- Merge-Friendly Post-Training Quantization for Multi-Target Domain Adaptation. [[PUB](https://proceedings.mlr.press/v267/shin25f.html)] [[CODE](https://github.com/ewsn1593/hdrq)]
+- MERGE3: Efficient Evolutionary Merging on Consumer-grade GPUs. [[PUB](https://proceedings.mlr.press/v267/mencattini25a.html)] [[CODE](https://github.com/tommasomncttn/merge3)]
+- QoS-Efficient Serving of Multiple Mixture-of-Expert LLMs Using Partial Runtime Reconfiguration. [[PUB](https://proceedings.mlr.press/v267/imani25a.html)] [[CODE](https://github.com/hamid-74/Multi-MoE)]
+- The Butterfly Effect: Neural Network Training Trajectories Are Highly Sensitive to Initial Conditions. [[PUB](https://proceedings.mlr.press/v267/altintas25a.html)] [[CODE](https://github.com/gsaltintas/lmc)]
+- Understanding Mode Connectivity via Parameter Space Symmetry. [[PUB](https://proceedings.mlr.press/v267/zhao25i.html)]
 - Clients Collaborate: Flexible Differentially Private Federated Learning with Guaranteed Improvement of Utility-Privacy Trade-off. [[PUB](https://openreview.net/forum?id=C7dmhyTDrx)] [[CODE](https://github.com/6lyc/FedCEO_Collaborate-with-Each-Other)]
 - Less is More: Federated Graph Learning with Alleviating Topology Heterogeneity from A Causal Perspective. [[PUB](https://openreview.net/forum?id=wleRTUQj07)]
 - SecEmb: Sparsity-Aware Secure Federated Learning of On-Device Recommender System with Large Embedding. [[PUB](https://openreview.net/forum?id=j7H4mbeOI1)] [[CODE](https://github.com/NusIoraPrivacy/SecEmb)]
@@ -1467,6 +1613,17 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### ICLR
 
+- Agent Skill Acquisition for Large Language Models via CycleQD. [[PUB](https://openreview.net/pdf?id=Kvdh12wGC0)] [[CODE](https://github.com/SakanaAI/CycleQD)]
+- Analysis of Linear Mode Connectivity via Permutation-Based Weight Matching: With Insights into Other Permutation Search Methods. [[PUB](https://openreview.net/pdf?id=lYRkGZZi9D)]
+- BadJudge: Backdoor Vulnerabilities of LLM-As-A-Judge. [[PUB](https://openreview.net/pdf?id=eC2a2IndIt)]
+- CollabEdit: Towards Non-destructive Collaborative Knowledge Editing. [[PUB](https://openreview.net/pdf?id=2PzozgigiA)] [[CODE](https://github.com/LINs-lab/CollabEdit)]
+- Convergence of Distributed Adaptive Optimization with Local Updates. [[PUB](https://openreview.net/pdf?id=VNg7srnvD9)]
+- Diversity-Rewarded CFG Distillation. [[PUB](https://openreview.net/pdf?id=lJ66m0ibQL)]
+- Layer Swapping for Zero-Shot Cross-Lingual Transfer in Large Language Models. [[PUB](https://openreview.net/pdf?id=vQhn4wrQ6j)]
+- Leveraging Submodule Linearity Enhances Task Arithmetic Performance in LLMs. [[PUB](https://openreview.net/pdf?id=irPcM6X5FV)] [[CODE](https://github.com/deep-analysis-research/slta)]
+- Linear Mode Connectivity in Differentiable Tree Ensembles. [[PUB](https://openreview.net/pdf?id=UqYNPyotxL)]
+- Merging LoRAs like Playing LEGO: Pushing the Modularity of LoRA to Extremes Through Rank-Wise Clustering. [[PUB](https://openreview.net/pdf?id=j6fsbpAllN)]
+- REEF: Representation Encoding Fingerprints for Large Language Models. [[PUB](https://openreview.net/pdf?id=SnDmPkOJ0T)] [[CODE](https://github.com/AI45Lab/REEF)]
 - Energy-based Backdoor Defense Against Federated Graph Learning. [[PUB](https://openreview.net/forum?id=5Jc7r5aqHJ)]
 - DEPT: Decoupled Embeddings for Pre-training Language Models. [[PUB](https://openreview.net/forum?id=vf5aUZT0Fz)]
 - Subgraph Federated Learning for Local Generalization. [[PUB](https://openreview.net/forum?id=cH65nS5sOz)] [[CODE](https://github.com/sung-won-kim/FedLoG)]
@@ -1531,6 +1688,7 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### TPAMI
 
+- A Comprehensive Survey of Forgetting in Deep Learning Beyond Continual Learning. [[PUB](https://doi.org/10.1109/TPAMI.2024.3498346)] [[CODE](https://github.com/ennengyang/awesome-forgetting-in-deep-learning)]
 - DFedADMM: Dual Constraint Controlled Model Inconsistency for Decentralize Federated Learning. [[PUB](https://doi.org/10.1109/TPAMI.2025.3546659)]
 - Federated Multi-View K-Means Clustering. [[PUB](https://doi.org/10.1109/TPAMI.2024.3520708)]
 - FedID: Enhancing Federated Learning Security Through Dynamic Identification. [[PUB](https://doi.org/10.1109/TPAMI.2025.3581555)]
@@ -1560,6 +1718,20 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### NeurIPS
 
+- $\texttt{Model-GLUE}$: Democratized LLM Scaling for A Large Model Zoo in the Wild. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/180a476f22a52b8ef14f42b2b927afcc-Abstract-Datasets_and_Benchmarks_Track.html)] [[CODE](https://github.com/Model-GLUE/Model-GLUE)]
+- A Practitioner's Guide to Real-World Continual Multimodal Pretraining. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/f1a6a2cdc7e65dbb4579e78f97cd2665-Abstract-Datasets_and_Benchmarks_Track.html)] [[CODE](https://github.com/ExplainableML/fomoinflux)]
+- An Information Theoretic Perspective on Conformal Prediction. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/b6fa3ed9624c184bd73e435123bd576a-Abstract-Conference.html)] [[CODE](https://github.com/Qualcomm-AI-research/info_cp)]
+- Banded Square Root Matrix Factorization for Differentially Private Model Training. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/1f7b3b0dd7710af02aac0db5be4cfc8d-Abstract-Conference.html)]
+- CLUES: Collaborative Private-domain High-quality Data Selection for LLMs via Training Dynamics. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/ff80e644be415af4bcd7e4b4efb2152f-Abstract-Conference.html)] [[CODE](https://github.com/Ryan0v0/CLUES)]
+- Differentially Private Stochastic Gradient Descent with Fixed-Size Minibatches: Tighter RDP Guarantees with or without Replacement. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/14fef58f09f2ebe69306e0a322e3be2b-Abstract-Conference.html)] [[CODE](https://github.com/star-ailab/FSRDP)]
+- Distributed Least Squares in Small Space via Sketching and Bias Reduction. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/86c283920335ed1fec3edee227e05fbf-Abstract-Conference.html)]
+- Don't Compress Gradients in Random Reshuffling: Compress Gradient Differences. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/99c80ceb10cb674110f03b2def6a5b76-Abstract-Conference.html)]
+- Efficient Streaming Algorithms for Graphlet Sampling. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/23d64d26abb5a0e9f2014cfcc700f82a-Abstract-Conference.html)]
+- Exploring and Exploiting the Asymmetric Valley of Deep Neural Networks. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/d2bdcd4f51eea138365af22b50f3bf0a-Abstract-Conference.html)]
+- How Does Black-Box Impact the Learning Guarantee of Stochastic Compositional Optimization?. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/c3010e98dc44b6f76df7cf82b5e12c77-Abstract-Conference.html)]
+- Randomized Exploration in Cooperative Multi-Agent Reinforcement Learning. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/8839556afa4efe2a7dc5aae5e0a22fd4-Abstract-Conference.html)] [[CODE](https://github.com/panxulab/MARL-CoopTS)]
+- The Empirical Impact of Neural Parameter Symmetries, or Lack Thereof. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/31d1946b6bccf54bdd4a811bedd9626b-Abstract-Conference.html)] [[CODE](https://github.com/cptq/asymmetric-networks)]
+- Universal Sample Coding. [[PUB](https://papers.nips.cc/paper_files/paper/2024/hash/ee8493dfdca7ead9f06c235725f98033-Abstract-Conference.html)] [[CODE](https://github.com/szymonkobus/universal-sample-coding)]
 - One-shot Federated Learning via Synthetic Distiller-Distillate Communication. [[PUB](https://openreview.net/forum?id=6292sp7HiE)]
 - Nonconvex Federated Learning on Compact Smooth Submanifolds With Heterogeneous Data. [[PUB](https://openreview.net/forum?id=uO53206oLJ)]
 - FedGMKD: An Efficient Prototype Federated Learning Framework through Knowledge Distillation and Discrepancy-Aware Aggregation. [[PUB](https://openreview.net/forum?id=c3OZBJpN7M)]
@@ -1692,6 +1864,8 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### JMLR
 
+- Buffered Asynchronous SGD for Byzantine Learning. [[PUB](https://jmlr.org/papers/v24/22-0184.html)]
+- Generalization Bounds for Noisy Iterative Algorithms Using Properties of Additive Noise Channels. [[PUB](https://jmlr.org/papers/v24/21-1396.html)]
 - FedCBO: Reaching Group Consensus in Clustered Federated Learning through Consensus-based Optimization. [[PUB](https://jmlr.org/papers/v25/23-0764.html)]
 - A Random Projection Approach to Personalized Federated Learning: Enhancing Communication Efficiency, Robustness, and Fairness. [[PUB](https://jmlr.org/papers/v25/23-0215.html)]
 - Compressed and distributed least-squares regression: convergence rates with applications to federated learning. [[PUB](https://jmlr.org/papers/v25/23-1040.html)]
@@ -1702,6 +1876,12 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### ICML
 
+- Collaborative Heterogeneous Causal Inference Beyond Meta-analysis. [[PUB](https://proceedings.mlr.press/v235/guo24c.html)]
+- Differentially Private Decentralized Learning with Random Walks. [[PUB](https://proceedings.mlr.press/v235/cyffers24a.html)] [[CODE](https://github.com/totilas/dprandomwalk)]
+- Equivariant Deep Weight Space Alignment. [[PUB](https://proceedings.mlr.press/v235/navon24a.html)] [[CODE](https://github.com/AvivNavon/deep-align)]
+- Harmony in Diversity: Merging Neural Networks with Canonical Correlation Analysis. [[PUB](https://proceedings.mlr.press/v235/horoi24a.html)] [[CODE](https://github.com/shoroi/align-n-merge)]
+- On the Emergence of Cross-Task Linearity in Pretraining-Finetuning Paradigm. [[PUB](https://proceedings.mlr.press/v235/zhou24e.html)] [[CODE](https://github.com/zzp1012/Cross-Task-Linearity)]
+- Variational Learning is Effective for Large Deep Networks. [[PUB](https://proceedings.mlr.press/v235/shen24b.html)] [[CODE](https://github.com/team-approx-bayes/ivon)]
 - Effective Federated Graph Matching. [[PUB](https://openreview.net/forum?id=rSfzchjIYu)]
 - Understanding Server-Assisted Federated Learning in the Presence of Incomplete Client Participation. [[PUB](https://openreview.net/forum?id=zwUEk9WpsR)]
 - Beyond the Federation: Topology-aware Federated Learning for Generalization to Unseen Clients. [[PUB](https://openreview.net/forum?id=2zLt2Odckx)]
@@ -1781,6 +1961,8 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### TPAMI
 
+- Advances and Challenges in Meta-Learning: A Technical Review. [[PUB](https://doi.org/10.1109/TPAMI.2024.3357847)]
+- FedCut: A Spectral Analysis Framework for Reliable Detection of Byzantine Colluders. [[PUB](https://doi.org/10.1109/TPAMI.2024.3375287)]
 - Federated Learning of Generalized Linear Causal Networks. [[PUB](https://ieeexplore.ieee.org/document/10480288)]
 - Cross-Modal Federated Human Activity Recognition. [[PUB](https://ieeexplore.ieee.org/document/10440498)]
 - Federated Gaussian Process: Convergence, Automatic Personalization and Multi-Fidelity Modeling. [[PUB](https://ieeexplore.ieee.org/document/10402074)] [[PDF](https://arxiv.org/abs/2111.14008)] [[CODE](https://github.com/UMDataScienceLab/Federated_Gaussian_Process)]
@@ -1798,6 +1980,8 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### ICLR
 
+- A Quadratic Synchronization Rule for Distributed Deep Learning. [[PUB](https://openreview.net/pdf?id=yroyhkhWS6)] [[CODE](https://github.com/hmgxr128/qsr)]
+- Merge, Then Compress: Demystify Efficient SMoE with Hints from Its Routing Policy. [[PUB](https://openreview.net/pdf?id=eFWG9Cy3WK)] [[CODE](https://github.com/UNITES-Lab/MC-SMoE)]
 - Enhancing One-Shot Federated Learning Through Data and Ensemble Co-Boosting. [[PUB](https://openreview.net/forum?id=tm8s3696Ox)]
 - One-shot Empirical Privacy Estimation for Federated Learning. [[PUB](https://openreview.net/forum?id=0BqyZSWfzo)] [[PDF](https://arxiv.org/abs/2302.03098)]
 - Stochastic Controlled Averaging for Federated Learning with Communication Compression. [[PUB](https://openreview.net/forum?id=jj5ZjZsWJe)] [[PDF](https://arxiv.org/abs/2308.08165)]
@@ -2020,6 +2204,7 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### UAI
 
+- Practical privacy-preserving Gaussian process regression via secret sharing. [[PUB](https://proceedings.mlr.press/v216/luo23a.html)]
 - FLASH: Automating federated learning using CASH. [[PUB](https://openreview.net/forum?id=5L66DZpPSHk)] [[SUPP](https://proceedings.mlr.press/v216/alam23a/alam23a-supp.pdf)] [[MATERIAL](https://openreview.net/attachment?id=5L66DZpPSHk&name=other_supplementary_material)]
 - Personalized federated domain adaptation for item-to-item recommendation. [[PUB](https://openreview.net/forum?id=7ypu4_en3Zm)] [[PDF](https://arxiv.org/abs/2306.03191)] [[SUPP](https://proceedings.mlr.press/v216/fan23a/fan23a-supp.pdf)] [[MATERIAL](https://openreview.net/attachment?id=7ypu4_en3Zm&name=other_supplementary_material)] [[CODE](https://github.com/zfan20/PFGNNPlus)]
 - Fed-LAMB: Layer-wise and Dimension-wise Locally Adaptive Federated Learning. [[PUB](https://openreview.net/forum?id=Q06wKxnHRv)] [[PDF](https://arxiv.org/abs/2110.00532)] [[SUPP](https://proceedings.mlr.press/v216/karimi23a/karimi23a-supp.pdf)] [[MATERIAL](https://openreview.net/attachment?id=Q06wKxnHRv&name=other_supplementary_material)]
@@ -2029,6 +2214,7 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### ICML
 
+- Beyond Lipschitz Smoothness: A Tighter Analysis for Nonconvex Optimization. [[PUB](https://proceedings.mlr.press/v202/hu23i.html)]
 - Dynamic Regularized Sharpness Aware Minimization in Federated Learning:  Approaching Global Consistency and Smooth Landscape. [[PUB](https://openreview.net/forum?id=vD1R00hROK)] [[PDF](https://arxiv.org/abs/2305.11584)] [[SLIDES](https://icml.cc/media/icml-2023/Slides/24651.pdf)]
 - Analysis of Error Feedback in Federated  Non-Convex Optimization with Biased Compression: Fast Convergence and  Partial Participation. [[PUB](https://openreview.net/forum?id=wbs1fKLfOe)] [[PDF](https://arxiv.org/abs/2211.14292)]
 - FedHPO-Bench: A Benchmark Suite for Federated Hyperparameter Optimization. [[PUB](https://openreview.net/forum?id=891ytYlYgB)] [[PDF](https://arxiv.org/abs/2206.03966)] [[CODE](https://github.com/alibaba/FederatedScope/tree/master/benchmark/FedHPOBench)]
@@ -2098,6 +2284,7 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### JMLR
 
+- Debiased Distributed Learning for Sparse Partial Linear Models in High Dimensions. [[PUB](https://jmlr.org/papers/v23/18-467.html)]
 - FedLab: A Flexible Federated Learning Framework :fire:. [[PUB](https://jmlr.org/papers/v24/22-0440.html)] [[PDF](https://arxiv.org/abs/2107.11621)] [[CODE](https://github.com/SMILELab-FL/FedLab)]
 - Minimax Estimation for Personalized Federated Learning: An Alternative between FedAvg and Local Training?. [[PUB](https://jmlr.org/papers/v24/21-0224.html)]
 - Memory-Based Optimization Methods for Model-Agnostic Meta-Learning and Personalized Federated Learning. [[PUB](https://jmlr.org/papers/v24/21-1301.html)] [[PDF](https://arxiv.org/abs/2106.04911)] [[CODE](https://github.com/bokun-wang/moml)]
@@ -2111,6 +2298,7 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### TPAMI
 
+- Source Free Semi-Supervised Transfer Learning for Diagnosis of Mental Disorders on fMRI Scans. [[PUB](https://doi.org/10.1109/TPAMI.2023.3298332)]
 - Tighter Regret Analysis and Optimization of Online Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10255290)] [[PDF](https://arxiv.org/abs/2205.06491)]
 - Efficient Federated Learning Via Local Adaptive Amended Optimizer With Linear Speedup. [[PDF](https://arxiv.org/abs/2308.00522)]
 - Federated Learning Via Inexact ADMM. [[PUB](https://ieeexplore.ieee.org/document/10040221)] [[PDF](https://arxiv.org/abs/2204.10607)] [[CODE](https://github.com/ShenglongZhou/FedADMM)]
@@ -2121,6 +2309,7 @@ Federated Learning papers accepted by top ML(machine learning) conference and jo
 
 #### ICLR
 
+- Learning Kernelized Contextual Bandits in a Distributed and Asynchronous Environment. [[PUB](https://openreview.net/pdf?id=-G1kjTFsSs)]
 - Personalized Federated Learning with Feature Alignment and Classifier Collaboration. [[PUB](https://openreview.net/forum?id=SXZr8aDKia)] [[CODE](https://github.com/JianXu95/FedPAC)]
 - MocoSFL: enabling cross-client collaborative self-supervised learning. [[PUB](https://openreview.net/forum?id=2QGJXyMNoPz)] [[CODE](https://github.com/SonyAI/MocoSFL)]
 - Single-shot General Hyper-parameter Optimization for Federated Learning. [[PUB](https://openreview.net/forum?id=3RhuF8foyPW)] [[PDF](https://arxiv.org/abs/2202.08338)] [[CODE](https://openreview.net/attachment?id=3RhuF8foyPW&name=SUPP_material)]
@@ -2703,6 +2892,7 @@ Federated Learning papers accepted by top DM(Data Mining) conference and journal
 
 #### KDD
 
+- FedTail-DT: A Dual-Teacher Framework for Long-Tailed Heterogeneous FL with CLIP Prototypes and Adaptive Aggregation. [[PUB](https://doi.org/10.1145/3770855.3817728)]
 - A Black Box Optimization-based Bidding Strategy for Data Consumers in Auction-based Federated Learning. [[PUB](https://doi.org/10.1145/3770855.3817888)]
 - Balanced Multimodal Federated Learning: An Efficient and Noise-Resilient Approach. [[PUB](https://doi.org/10.1145/3770855.3817662)]
 - Caesar: Optimizing Federated Learning via Low-deviation Compression. [[PUB](https://doi.org/10.1145/3770854.3780170)]
@@ -2758,6 +2948,7 @@ Federated Learning papers accepted by top DM(Data Mining) conference and journal
 
 #### KDD
 
+- Large Language Models: Architecture and Training. From Next-Word Prediction to Reasoning. [[PUB](https://doi.org/10.1145/3711896.3736805)]
 - A Unified Solution to Diverse Heterogeneities in One-Shot Federated Learning. [[PUB](https://doi.org/10.1145/3711896.3736825)] [[CODE](https://github.com/Jun-B0518/FedHydra)]
 - Asymmetrical Reciprocity-based Federated Learning for Resolving Disparities in Medical Diagnosis. [[PUB](https://doi.org/10.1145/3690624.3709235)]
 - Breaking the Memory Wall for Heterogeneous Federated Learning via Progressive Training. [[PUB](https://doi.org/10.1145/3690624.3709284)]
@@ -2838,6 +3029,7 @@ Federated Learning papers accepted by top DM(Data Mining) conference and journal
 
 #### KDD
 
+- FedSkill: Privacy Preserved Interpretable Skill Learning via Imitation. [[PUB](https://doi.org/10.1145/3580305.3599349)]
 - Privacy Matters: Vertical Federated Linear Contextual Bandits for Privacy Protected Recommendation. [[PUB](https://dl.acm.org/doi/10.1145/3580305.3599475)] [[PDF](https://arxiv.org/abs/2210.11050)]
 - FedDefender: Client-Side Attack-Tolerant Federated Learning. [[PUB](https://dl.acm.org/doi/10.1145/3580305.3599346)] [[PDF](https://arxiv.org/abs/2307.09048)] [[CODE](https://github.com/deu30303/feddefender)]
 - FedAPEN: Personalized Cross-silo Federated Learning with Adaptability to Statistical Heterogeneity. [[PUB](https://dl.acm.org/doi/10.1145/3580305.3599344)] [[CODE](https://github.com/zhenqincn/FedAPEN)]
@@ -3014,10 +3206,21 @@ Federated Learning papers accepted by top Secure conference and journal, Includi
 - ZKSL: Verifiable and Efficient Split Federated Learning via Asynchronous Zero-Knowledge Proofs. [[PUB](https://www.ndss-symposium.org/ndss-paper/zksl-verifiable-and-efficient-split-federated-learning-via-asynchronous-zero-knowledge-proofs/)]
 - SVDefense: Effective Defense against Gradient Inversion Attacks via Singular Value Decomposition. [[PUB](https://www.ndss-symposium.org/ndss-paper/svdefense-effective-defense-against-gradient-inversion-attacks-via-singular-value-decomposition/)]
 
+#### USENIX Security
+
+- Cracking Federated Privacy: Initialization-Resilient Gradient Inversion with Fine-Grained Reconstruction. [[PUB](https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-kaiming)]
+- Fend for Yourself! Backdoor Purification in Federated Graph Learning with an Evolving Knowledge Anchor. [[PUB](https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-chengcheng)]
+- United We Defend: Collaborative Membership Inference Defenses in Federated Learning. [[PUB](https://www.usenix.org/conference/usenixsecurity26/presentation/bai)]
+- When the Aggregator Cheats: Data-Free Backdoors in Federated LLM-based QA Systems. [[PUB](https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-chenqing)]
+- Secure Distributed RSA Modulus Generation Revisited: A Faster and More Communication-Efficient Construction. [[PUB](https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-shaojing)]
+- SONIC: Concurrent Oblivious RAM & Data Structures for Low-Latency and High-Throughput. [[PUB](https://www.usenix.org/conference/usenixsecurity26/presentation/talur)]
+- Lighthouse: Single-Server Secure Aggregation with O(1) Server-Committee Communication at Scale. [[PUB](https://www.usenix.org/conference/usenixsecurity26/presentation/garg-sanjam)]
+
 ### 2025
 
 #### CCS
 
+- LZKSA: Lattice-Based Special Zero-Knowledge Proofs for Secure Aggregation's Input Verification. [[PUB](https://doi.org/10.1145/3719027.3744812)]
 - Armadillo: Robust Single-Server Secure Aggregation for Federated Learning with Input Validation. [[PUB](https://doi.org/10.1145/3719027.3765216)]
 - FilterFL: Knowledge Filtering-based Data-Free Backdoor Defense for Federated Learning. [[PUB](https://doi.org/10.1145/3719027.3744883)]
 - Harnessing Sparsification in Federated Learning: A Secure, Efficient, and Differentially Private Realization. [[PUB](https://doi.org/10.1145/3719027.3765044)]
@@ -3027,6 +3230,7 @@ Federated Learning papers accepted by top Secure conference and journal, Includi
 
 #### USENIX Security
 
+- Boosting Gradient Leakage Attacks: Data Reconstruction in Realistic FL Settings. [[PUB](https://www.usenix.org/conference/usenixsecurity25/presentation/fan-boosting)]
 - DP-BREM: Differentially-Private and Byzantine-Robust Federated Learning with Client Momentum. [[PUB](https://www.usenix.org/conference/usenixsecurity25/presentation/gu-xiaolan)]
 - FastLloyd: Federated, Accurate, Secure, and Tunable k-Means Clustering with Differential Privacy. [[PUB](https://www.usenix.org/conference/usenixsecurity25/presentation/diaa)]
 - From Risk to Resilience: Towards Assessing and Mitigating the Risk of Data Reconstruction Attacks in Federated Learning. [[PUB](https://www.usenix.org/conference/usenixsecurity25/presentation/xu-xiangrui)]
@@ -3048,6 +3252,7 @@ Federated Learning papers accepted by top Secure conference and journal, Includi
 
 #### NDSS
 
+- Do We Really Need to Design New Byzantine-robust Aggregation Rules?. [[PUB](https://www.ndss-symposium.org/ndss-paper/do-we-really-need-to-design-new-byzantine-robust-aggregation-rules/)]
 - Privacy-Preserving Data Deduplication for Enhancing Federated Learning of Language Models. [[PUB](https://www.ndss-symposium.org/ndss-paper/privacy-preserving-data-deduplication-for-enhancing-federated-learning-of-language-models/)]
 - Scale-MIA: A Scalable Model Inversion Attack against Secure Federated Learning via Latent Space Reconstruction. [[PUB](https://www.ndss-symposium.org/ndss-paper/scale-mia-a-scalable-model-inversion-attack-against-secure-federated-learning-via-latent-space-reconstruction/)] [[CODE](https://github.com/unknown123489/Scale-MIA)]
 - URVFL: Undetectable Data Reconstruction Attack on Vertical Federated Learning. [[PUB](https://www.ndss-symposium.org/ndss-paper/urvfl-undetectable-data-reconstruction-attack-on-vertical-federated-learning/)] [[CODE](https://github.com/duanyiyao/URVFL)]
@@ -3069,6 +3274,8 @@ Federated Learning papers accepted by top Secure conference and journal, Includi
 
 #### CCS
 
+- Conan: Distributed Proofs of Compliance for Anonymous Data Collection. [[PUB](https://doi.org/10.1145/3658644.3690264)]
+- Mithridates: Auditing and Boosting Backdoor Resistance of Machine Learning Pipelines. [[PUB](https://doi.org/10.1145/3658644.3690337)] [[CODE](https://github.com/ebagdasa/mithridates)]
 - Byzantine-Robust Decentralized Federated Learning. [[PUB](https://dl.acm.org/doi/10.1145/3658644.3670307)]
 - Not One Less: Exploring Interplay between User Profiles and Items in Untargeted Attacks against Federated Recommendation. [[PUB](https://dl.acm.org/doi/10.1145/3658644.3670365)]
 - Cross-silo Federated Learning with Record-level Personalized Differential Privacy. [[PUB](https://dl.acm.org/doi/10.1145/3658644.3670351)]
@@ -3092,6 +3299,7 @@ Federated Learning papers accepted by top Secure conference and journal, Includi
 
 #### S&P
 
+- Distributed & Scalable Oblivious Sorting and Shuffling. [[PUB](https://doi.org/10.1109/SP54263.2024.00153)]
 - Protecting Label Distribution in Cross-Silo Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10646748)]
 - FLShield: A Validation Based Federated Learning Framework to Defend Against Poisoning Attacks. [[PUB](https://ieeexplore.ieee.org/document/10646613)]
 - BadVFL: Backdoor Attacks in Vertical Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10646664)]
@@ -3116,6 +3324,7 @@ Federated Learning papers accepted by top Secure conference and journal, Includi
 
 #### USENIX Security
 
+- Tight Auditing of Differentially Private Machine Learning. [[PUB](https://www.usenix.org/conference/usenixsecurity23/presentation/nasr)]
 - Every Vote Counts: Ranking-Based Training of Federated Learning to Resist Poisoning Attacks. [[PUB](https://www.usenix.org/conference/usenixsecurity23/presentation/mozaffari)] [[PDF](https://arxiv.org/abs/2110.04350)]
 - PrivateFL: Accurate, Differentially Private Federated Learning via Personalized Data Transformation. [[PUB](https://www.usenix.org/conference/usenixsecurity23/presentation/yang-yuchen)] [[CODE](https://github.com/BHui97/PrivateFL)]
 - Gradient Obfuscation Gives a False Sense of Security in Federated Learning. [[PUB](https://www.usenix.org/conference/usenixsecurity23/presentation/yue)] [[PDF](https://arxiv.org/abs/2206.04055)] [[CODE](https://github.com/KAI-YUE/rog)]
@@ -3129,6 +3338,7 @@ Federated Learning papers accepted by top Secure conference and journal, Includi
 
 #### S&P
 
+- On the (In)security of Peer-to-Peer Decentralized Machine Learning. [[PUB](https://doi.org/10.1109/SP46215.2023.10179291)] [[CODE](https://github.com/spring-epfl/privacydecentralizedlearning)]
 - FedRecover: Recovering from Poisoning Attacks in Federated Learning using Historical Information. [[PUB](https://www.computer.org/csdl/proceedings-article/sp/2023/933600a326/1He7Y3q8FMY)] [[PDF](https://arxiv.org/abs/2210.10936)]
 - Scalable and Privacy-Preserving Federated Principal Component Analysis. [[PUB](https://ieeexplore.ieee.org/document/10179350)] [[PDF](https://arxiv.org/abs/2304.00129)]
 - BayBFed: Bayesian Backdoor Defense for Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10179362)] [[PDF](https://arxiv.org/abs/2301.09508)]
@@ -3258,6 +3468,14 @@ Federated Learning papers accepted by top CV(computer vision) conference and jou
 
 #### CVPR
 
+- Personalized Longitudinal Medical Report Generation via Temporally-Aware Federated Adaptation. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Personalized_Longitudinal_Medical_Report_Generation_via_Temporally-Aware_Federated_Adaptation_CVPR_2026_paper.html)]
+- Eliminate Distance Differences Induced by Backdoor Attacks: Layer-Selective Training and Clipping to Mask Backdoor Models. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Eliminate_Distance_Differences_Induced_by_Backdoor_Attacks_Layer-Selective_Training_and_CVPR_2026_paper.html)]
+- Globscope: Toward a Global View of the Loss Landscape. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Mustaq_Globscope_Toward_a_Global_View_of_the_Loss_Landscape_CVPR_2026_paper.html)]
+- Label-Free Cross-Task LoRA Merging with Null-Space Compression. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Label-Free_Cross-Task_LoRA_Merging_with_Null-Space_Compression_CVPR_2026_paper.html)] [[CODE](https://github.com/wonyoung01/nsc_merging)]
+- MOMO: Mars Orbital MOdel Foundation Model for Mars Orbital Applications. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Purohit_MOMO_Mars_Orbital_MOdel_Foundation_Model_for_Mars_Orbital_Applications_CVPR_2026_paper.html)]
+- OS-Fed: One Snapshot Is All You Need. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_OS-Fed_One_Snapshot_Is_All_You_Need_CVPR_2026_paper.html)]
+- Sparse Task Vector Mixup with Hypernetworks for Efficient Knowledge Transfer in Whole-Slide Image Prognosis. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Sparse_Task_Vector_Mixup_with_Hypernetworks_for_Efficient_Knowledge_Transfer_CVPR_2026_paper.html)]
+- Stealing Split Learning Bottom Models by Recovering Embedding Geometry. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stealing_Split_Learning_Bottom_Models_by_Recovering_Embedding_Geometry_CVPR_2026_paper.html)]
 - Batman: Benign Knowledge Alignment Through Malicious Null Space in Federated Backdoor Attack. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/He_Batman_Benign_Knowledge_Alignment_Through_Malicious_Null_Space_in_Federated_CVPR_2026_paper.html)]
 - Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_Computation_and_Communication_Efficient_Federated_Unlearning_via_On-server_Gradient_Conflict_CVPR_2026_paper.html)]
 - Controllable Federated Prompt Learning at Test Time. [[PUB](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Controllable_Federated_Prompt_Learning_at_Test_Time_CVPR_2026_paper.html)]
@@ -3320,6 +3538,10 @@ Federated Learning papers accepted by top CV(computer vision) conference and jou
 
 #### ECCV
 
+- AnaPFL: When Closed-Form Solutions Meet Generalization and Personalization in Personalized Federated Learning. [[PUB](https://doi.org/10.1007/978-3-032-37225-3_33)]
+- Benchmarking Federated Learning and Knowledge Distillation for Point Cloud Classification. [[PUB](https://doi.org/10.1007/978-3-032-36987-1_34)]
+- H-SFP: Hierarchical Federated Learning with Decoupled Split-Model Prototyping. [[PUB](https://doi.org/10.1007/978-3-032-37189-8_18)]
+- Sum: Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors for Federated Class Incremental Learning. [[PUB](https://doi.org/10.1007/978-3-032-37258-1_12)]
 - Capturing Spectral and Spatial Patterns for Federated Remote Sensing Segmentation. [[PUB](https://doi.org/10.1007/978-3-032-37235-2_27)]
 - Class-Wise Contribution Estimation via Logit Maximization for Federated Learning. [[PUB](https://doi.org/10.1007/978-3-032-37196-6_8)]
 - Diffusion to Obfuscation: Time-Adaptive Synthesized Generation Against Gradient Leakage Attacks in Federated Learning. [[PUB](https://doi.org/10.1007/978-3-032-37369-4_10)]
@@ -3346,6 +3568,9 @@ Federated Learning papers accepted by top CV(computer vision) conference and jou
 
 #### ijcv
 
+- Synergizing Disentangled Representation and Split Federated Learning to Break Centralized Bottlenecks in Gaze Estimation. [[PUB](https://doi.org/10.1007/s11263-026-03084-8)]
+- ASNA: A Novel Adaptive Sparse Neural Architecture for Embedded Systems. [[PUB](https://doi.org/10.1007/s11263-026-02869-1)]
+- Dual Adaptive Visual-Semantic Prompt Collaboration for Generalized Zero-Shot Learning. [[PUB](https://doi.org/10.1007/s11263-026-02998-7)]
 - Adaptive Differential Privacy Noise Injection for Decentralized Federated Learning of Visual Recognition Tasks. [[PUB](https://doi.org/10.1007/s11263-026-02969-y)]
 - Federated Learning Meets Test-Time Adaptation: Methods, Challenges, and Future Directions. [[PUB](https://doi.org/10.1007/s11263-026-02937-6)]
 - FedPD++: Enhanced Federated Open-Set Recognition with Parameter Disentanglement. [[PUB](https://doi.org/10.1007/s11263-026-02861-9)] [[CODE](https://github.com/CUHK-AIM-Group/FedPD)]
@@ -3356,6 +3581,11 @@ Federated Learning papers accepted by top CV(computer vision) conference and jou
 ### 2025
 
 #### iccv
+- DuET: Dual Incremental Object Detection via Exemplar-Free Task Arithmetic. [[PUB](https://doi.org/10.1109/ICCV51701.2025.00299)]
+- FED-PsyAU: Privacy-Preserving Micro-Expression Recognition via Psychological AU Coordination and Dynamic Facial Motion Modeling. [[PUB](https://doi.org/10.1109/ICCV51701.2025.01341)] [[CODE](https://github.com/MELABIPCAS/FED-PsyAU.git)]
+- Mind the Cost of Scaffold! Benign Clients May Even Become Accomplices of Backdoor Attack. [[PUB](https://doi.org/10.1109/ICCV51701.2025.00155)]
+- Secure On-Device Video OOD Detection Without Backpropagation. [[PUB](https://doi.org/10.1109/ICCV51701.2025.00018)] [[CODE](https://github.com/Dystopians/SecDOOD)]
+- Towards Performance Consistency in Multi-Level Model Collaboration. [[PUB](https://doi.org/10.1109/ICCV51701.2025.00247)]
 - A Framework for Double-Blind Federated Adaptation of Foundation Models. [[PUB](https://doi.org/10.1109/ICCV51701.2025.00094)] [[CODE](https://github.com/tnurbek/blindfed)]
 - Class-Wise Federated Averaging for Efficient Personalization. [[PUB](https://doi.org/10.1109/ICCV51701.2025.00173)]
 - Client2Vec: Improving Federated Learning by Distribution Shifts Aware Client Indexing. [[PUB](https://doi.org/10.1109/ICCV51701.2025.00141)] [[CODE](https://github.com/LINs-lab/client2vec)]
@@ -3398,6 +3628,7 @@ Federated Learning papers accepted by top CV(computer vision) conference and jou
 - Weakly Supervised Visible-Infrared Person Re-Identification via Heterogeneous Expert Collaborative Consistency Learning. [[PUB](https://doi.org/10.1109/ICCV51701.2025.01176)] [[CODE](https://github.com/KongLingqi2333/WSL-VIReID)]
 #### MM
 
+- Towards a Global Spatial-Temporal Food Memory: A Vision for Privacy-Preserving Collaborative Multimedia Analysis. [[PUB](https://doi.org/10.1145/3746027.3758154)]
 - Client-Server Co-design with Multi-modal Codebooks Makes Better and Faster Federate Knowledge Sharing. [[PUB](https://doi.org/10.1145/3746027.3755311)]
 - Consistency of Local and Global Flatness for Federated Learning. [[PUB](https://doi.org/10.1145/3746027.3755226)] [[CODE](https://github.com/junkangLiu0/FedNSAM)]
 - Discovering Maximum Frequency Consensus: Lightweight Federated Learning for Medical Image Segmentation. [[PUB](https://doi.org/10.1145/3746027.3755528)]
@@ -3424,6 +3655,7 @@ Federated Learning papers accepted by top CV(computer vision) conference and jou
 
 #### CVPR
 
+- Extrapolating and Decoupling Image-to-Video Generation Models: Motion Modeling is Easier Than You Think. [[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Tian_Extrapolating_and_Decoupling_Image-to-Video_Generation_Models_Motion_Modeling_is_Easier_CVPR_2025_paper.html)] [[CODE](https://github.com/Chuge0335/EDG)]
 - Federated Learning with Domain Shift Eraser. [[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Federated_Learning_with_Domain_Shift_Eraser_CVPR_2025_paper.html)]
 - Beyond Local Sharpness: Communication-Efficient Global Sharpness-aware Minimization for Federated Learning. [[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Caldarola_Beyond_Local_Sharpness_Communication-Efficient_Global_Sharpness-aware_Minimization_for_Federated_Learning_CVPR_2025_paper.html)] [[CODE](https://github.com/pietrocagnasso/fedgloss)]
 - FedBiP: Heterogeneous One-Shot Federated Learning with Personalized Latent Diffusion Models. [[PUB](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_FedBiP_Heterogeneous_One-Shot_Federated_Learning_with_Personalized_Latent_Diffusion_Models_CVPR_2025_paper.html)] [[CODE](https://github.com/HaokunChen245/FedBiP)]
@@ -3664,6 +3896,13 @@ Federated Learning papers accepted by top CV(computer vision) conference and jou
 
 #### CVPR
 
+- A Unified Knowledge Distillation Framework for Deep Directed Graphical Models. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Chen_A_Unified_Knowledge_Distillation_Framework_for_Deep_Directed_Graphical_Models_CVPR_2023_paper.html)] [[CODE](https://github.com/YizhuoChen99/KD4DGM-CVPR)]
+- Breaching FedMD: Image Recovery via Paired-Logits Inversion Attack. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Takahashi_Breaching_FedMD_Image_Recovery_via_Paired-Logits_Inversion_Attack_CVPR_2023_paper.html)] [[CODE](https://github.com/FLAIR-THU/PairedLogitsInversion)]
+- CaPriDe Learning: Confidential and Private Decentralized Learning Based on Encryption-Friendly Distillation Loss. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Tastan_CaPriDe_Learning_Confidential_and_Private_Decentralized_Learning_Based_on_Encryption-Friendly_CVPR_2023_paper.html)] [[CODE](https://github.com/tnurbek/capride-learning)]
+- DynaFed: Tackling Client Data Heterogeneity With Global Dynamics. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Pi_DynaFed_Tackling_Client_Data_Heterogeneity_With_Global_Dynamics_CVPR_2023_paper.html)]
+- Efficient On-Device Training via Gradient Filtering. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Yang_Efficient_On-Device_Training_via_Gradient_Filtering_CVPR_2023_paper.html)] [[CODE](https://github.com/sldgroup/gradientfilter-cvpr23)]
+- Learning To Generate Image Embeddings With User-Level Differential Privacy. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Xu_Learning_To_Generate_Image_Embeddings_With_User-Level_Differential_Privacy_CVPR_2023_paper.html)] [[CODE](https://github.com/google-research/federated)]
+- Masked Jigsaw Puzzle: A Versatile Position Embedding for Vision Transformers. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Ren_Masked_Jigsaw_Puzzle_A_Versatile_Position_Embedding_for_Vision_Transformers_CVPR_2023_paper.html)] [[CODE](https://github.com/yhlleo/MJP)]
 - Rethinking Federated Learning With Domain Shift: A Prototype View. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Huang_Rethinking_Federated_Learning_With_Domain_Shift_A_Prototype_View_CVPR_2023_paper.html)] [[CODE](https://github.com/WenkeHuang/RethinkFL)]
 - Class Balanced Adaptive Pseudo Labeling for Federated Semi-Supervised Learning. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Li_Class_Balanced_Adaptive_Pseudo_Labeling_for_Federated_Semi-Supervised_Learning_CVPR_2023_paper.html)] [[CODE](https://github.com/minglllli/CBAFed)]
 - DaFKD: Domain-Aware Federated Knowledge Distillation. [[PUB](https://openaccess.thecvf.com/content/CVPR2023/html/Wang_DaFKD_Domain-Aware_Federated_Knowledge_Distillation_CVPR_2023_paper.html)] [[CODE](https://github.com/haozhaowang/DaFKD2023)]
@@ -3900,6 +4139,14 @@ Federated Learning papers accepted by top AI and NLP conference and journal, inc
 
 #### ACL
 
+- Among Us: Measuring and Mitigating Malicious Contributions in Model Collaboration Systems. [[PUB](https://aclanthology.org/2026.acl-long.725/)]
+- Can Continual Pretraining Bridge the Performance Gap between General-purpose and Specialized Language Models in the Medical Domain?. [[PUB](https://aclanthology.org/2026.acl-long.17/)]
+- DRIFT: Transferring Reasoning Priors for Efficient MLLM Fine-Tuning. [[PUB](https://aclanthology.org/2026.findings-acl.1015/)]
+- From Atomic to Complex tasks: Cross-Tasking Improves Zero-Shot Argument Generation and Retrieval. [[PUB](https://aclanthology.org/2026.findings-acl.1246/)]
+- Investigating Cross-Modal Skill Injection: Scenarios, Methods, and Hyperparameters. [[PUB](https://aclanthology.org/2026.acl-long.571/)]
+- Practical Guidelines for Model Merging in LLMs Pre-Training. [[PUB](https://aclanthology.org/2026.acl-industry.105/)]
+- Revisiting Model Interpolation for Efficient Reasoning. [[PUB](https://aclanthology.org/2026.acl-long.389/)] [[CODE](https://github.com/wutaiqiang/MI)]
+- Temporal Sampling for Forgotten Reasoning in LLMs. [[PUB](https://aclanthology.org/2026.acl-long.1305/)] [[CODE](https://github.com/uw-nsl/temporal_forgetting)]
 - CO-EVO: Co-evolving Semantic Anchoring and Style Diversification for Federated DG-ReID. [[PUB](https://aclanthology.org/2026.acl-long.1493/)] [[CODE](https://github.com/NanYiyuzurn/ACL-LGPS-2026)]
 - DFAMS: Dynamic-flow guided Federated Alignment based Multi-prototype Search. [[PUB](https://aclanthology.org/2026.acl-long.1135/)]
 - Does Locality Cost in Polish Medical Text Classification? Duplicate-Aware Evaluation of Federated Learning. [[PUB](https://aclanthology.org/2026.acl-srw.44/)]
@@ -3933,10 +4180,58 @@ Federated Learning papers accepted by top AI and NLP conference and journal, inc
 - Why Do More Experts Fail? A Theoretical Analysis of Model Merging. [[PUB](https://aclanthology.org/2026.acl-long.2108/)]
 - Will it Merge? On The Causes of Model Mergeability. [[PUB](https://aclanthology.org/2026.findings-acl.1322/)]
 
+#### EMNLP
+
+- A Wolf in Sheep&apos;s Clothing: Targeted Routing Hijacking in Federated RAG. [[PUB](https://aclanthology.org/2026.emnlp-main.668/)]
+- Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity. [[PUB](https://aclanthology.org/2026.findings-emnlp.608/)]
+- FAVoR: Measuring and Mitigating Author-Style Homogenization in Federated Personalized Generation. [[PUB](https://aclanthology.org/2026.emnlp-main.365/)]
+- FedAnchor: Differentially Private Federated LoRA via Weight Anchoring. [[PUB](https://aclanthology.org/2026.emnlp-industry.211/)]
+- FedCoT: Communication-Efficient Federated Reasoning Enhancement for Large Language Models. [[PUB](https://aclanthology.org/2026.findings-emnlp.127/)]
+- FedLing: Linguistic-Structure-Aware Federated Learning for Fair Multilingual LLM Adaptation. [[PUB](https://aclanthology.org/2026.findings-emnlp.440/)]
+- FedLoRAGuard: Federated Dynamic Graph Neural Networks with Differential-Privacy Certificates for LoRA Adapter Integrity Verification. [[PUB](https://aclanthology.org/2026.findings-emnlp.1463/)]
+- FedSubMuon: Communication-Efficient Federated LLM Fine-Tuning via Structured Subspace Muon. [[PUB](https://aclanthology.org/2026.findings-emnlp.990/)]
+- PRISM: Private Rank-Invariant Subspace Memory for Federated Continual Fine-Tuning under Local Differential Privacy. [[PUB](https://aclanthology.org/2026.emnlp-main.313/)]
+- Privacy-Preserving Heterogeneous Multi-LLM Federated Inference for Cognitive Diagnosis. [[PUB](https://aclanthology.org/2026.findings-emnlp.1318/)]
+- SemFed: Semantic Federated Reinforcement Learning for Heterogeneous LLM Agents. [[PUB](https://aclanthology.org/2026.findings-emnlp.1147/)]
+- A Single Suffix to Break Them All: Basin-Aware Jailbreaks for Merged Model Families. [[PUB](https://aclanthology.org/2026.findings-emnlp.280/)]
+- Aligning LLMs for Crystal Material Design: Test-Time Reinforcement Learning and Model Merging. [[PUB](https://aclanthology.org/2026.findings-emnlp.2238/)]
+- Assembling the CREW: A Collaborative Multi-agent Reinforcement Learning Framework for Automated Related Work Generation. [[PUB](https://aclanthology.org/2026.emnlp-main.2052/)] [[CODE](https://github.com/YenPBao/CREW-Collaborative-MARL.git)]
+- Atoms and Grammar of the Heart: Geometry-Aligned Discrete Tokenization for ECG Language Modeling. [[PUB](https://aclanthology.org/2026.findings-emnlp.685/)]
+- CAMFT: Conflict-Aware Mergeable Fine-Tuning for Large Language Models. [[PUB](https://aclanthology.org/2026.findings-emnlp.1485/)] [[CODE](https://github.com/gyanchow/CAMFT-LLM)]
+- Can Heterogeneous Language Models Be Fused?. [[PUB](https://aclanthology.org/2026.emnlp-main.939/)]
+- CoMerge: Conflict-Driven Preference Optimization for Multi-Task Model Merging. [[PUB](https://aclanthology.org/2026.emnlp-main.1281/)]
+- Compressing Sequences in the Latent Embedding Space: K-Token Merging for Large Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.19/)] [[CODE](https://github.com/shsjxzh/K-Token-Merging)]
+- CPF: Concept-based Probabilistic Fingerprinting for Copyright Protection in Multimodal Large Language Models. [[PUB](https://aclanthology.org/2026.findings-emnlp.2476/)]
+- DARTS: Decoder-Aware Representation Tuning via Surgery for Model Merging. [[PUB](https://aclanthology.org/2026.emnlp-main.2510/)]
+- Decouple and Orthogonalize: A Data-Free Framework for LoRA Merging. [[PUB](https://aclanthology.org/2026.findings-emnlp.1516/)]
+- Fork-Merge Decoding: Enhancing Multimodal Understanding in Audio-Visual Large Language Models. [[PUB](https://aclanthology.org/2026.findings-emnlp.1392/)]
+- Hierarchical Wasserstein Merging for Multi-Domain Multi-Task Learning: From Specialists to a Generalist. [[PUB](https://aclanthology.org/2026.findings-emnlp.2305/)]
+- Learning Composable Chains-of-Thought. [[PUB](https://aclanthology.org/2026.findings-emnlp.1408/)]
+- Learning to Predict Future-Aligned Research Proposals with Language Models. [[PUB](https://aclanthology.org/2026.findings-emnlp.1595/)]
+- Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems. [[PUB](https://aclanthology.org/2026.emnlp-main.1735/)] [[CODE](https://github.com/rajibrhasan/gated-memory-routing)]
+- MCL: Meta-Collaborative Learning for Generalized Personalized Dialogue Generation. [[PUB](https://aclanthology.org/2026.findings-emnlp.1856/)]
+- Mitigating Model Merging Conflicts via Knowledge-Aware Task Vector Purification. [[PUB](https://aclanthology.org/2026.emnlp-main.200/)]
+- MultiSessionCollab: Learning User Preferences with Memory to Improve Long-Term Collaboration. [[PUB](https://aclanthology.org/2026.emnlp-main.124/)]
+- Neuronal Redundancy Reduction and Collaborative Learning for Parameter-Efficient Mixture-of-Experts. [[PUB](https://aclanthology.org/2026.emnlp-main.2027/)]
+- RAMP: Regime-Aware Merge-Prune Token Compression for ASR-Oriented Audio-Language Models. [[PUB](https://aclanthology.org/2026.findings-emnlp.1609/)]
+- ResMerge: Residual-based Spectral Merging of Large Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.987/)]
+- SimRule: Collaborative Similarity-Driven Rule Learning for Interpretable Temporal Knowledge Graph Forecasting. [[PUB](https://aclanthology.org/2026.findings-emnlp.1824/)]
+- Teaching by Learning: Harnessing LLMs Collaboration for Adaptive Data Synthesis via Cognitive Load Feedback. [[PUB](https://aclanthology.org/2026.emnlp-main.1214/)]
+- Transferring Math Reasoning Abilities from LLMs to MLLMs via Causal-Aware Model Merging. [[PUB](https://aclanthology.org/2026.findings-emnlp.1943/)]
+- Warm Up with a Rubric, Then Merge: Decoupling Grounding Gains from Reasoning Costs in Vision-Language Models. [[PUB](https://aclanthology.org/2026.emnlp-main.2148/)]
+
 ### 2025
 
 #### EMNLP
 
+- BTS: Harmonizing Specialized Experts into a Generalist LLM. [[PUB](https://aclanthology.org/2025.emnlp-main.347/)]
+- EmByte: Decomposition and Compression Learning for Small yet Private NLP. [[PUB](https://aclanthology.org/2025.findings-emnlp.379/)]
+- FedMABench: Benchmarking Mobile GUI Agents on Decentralized Heterogeneous User Data. [[PUB](https://aclanthology.org/2025.emnlp-main.1341/)] [[CODE](https://github.com/wwh0411/FedMABench)]
+- HydraOpt: Navigating the Efficiency-Performance Trade-off of Adapter Merging. [[PUB](https://aclanthology.org/2025.emnlp-main.1365/)]
+- LaMDAgent: An Autonomous Framework for Post-Training Pipeline Optimization via LLM Agents. [[PUB](https://aclanthology.org/2025.emnlp-main.1529/)]
+- Layer-Aware Task Arithmetic: Disentangling Task-Specific and Instruction-Following Knowledge. [[PUB](https://aclanthology.org/2025.findings-emnlp.644/)]
+- Locate-then-Merge: Neuron-Level Parameter Fusion for Mitigating Catastrophic Forgetting in Multimodal LLMs. [[PUB](https://aclanthology.org/2025.findings-emnlp.372/)]
+- QualBench: Benchmarking Chinese LLMs with Localized Professional Qualifications for Vertical Domain Evaluation. [[PUB](https://aclanthology.org/2025.emnlp-main.303/)] [[CODE](https://github.com/mengze-hong/QualBench)]
 - Can Federated Learning Safeguard Private Data in LLM Training? Vulnerabilities, Attacks, and Defense Evaluation. [[PUB](https://aclanthology.org/2025.findings-emnlp.1303/)]
 - EcoLoRA: Communication-Efficient Federated Fine-Tuning of Large Language Models. [[PUB](https://doi.org/10.18653/v1/2025.emnlp-main.1046)]
 - Enhancing Model Privacy in Federated Learning with Random Masking and Quantization. [[PUB](https://aclanthology.org/2025.findings-emnlp.632/)]
@@ -3969,6 +4264,14 @@ Federated Learning papers accepted by top AI and NLP conference and journal, inc
 
 #### ACL
 
+- Asymmetric Conflict and Synergy in Post-training for LLM-based Multilingual Machine Translation. [[PUB](https://aclanthology.org/2025.findings-acl.944/)]
+- AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs. [[PUB](https://aclanthology.org/2025.acl-long.990/)]
+- Combining Domain and Alignment Vectors Provides Better Knowledge-Safety Trade-offs in LLMs. [[PUB](https://aclanthology.org/2025.acl-short.22/)]
+- Disentangling Biased Knowledge from Reasoning in Large Language Models via Machine Unlearning. [[PUB](https://aclanthology.org/2025.acl-long.305/)]
+- Less for More: Enhanced Feedback-aligned Mixed LLMs for Molecule Caption Generation and Fine-Grained NLI Evaluation. [[PUB](https://aclanthology.org/2025.acl-long.144/)]
+- Neural Parameter Search for Slimmer Fine-Tuned Models and Better Transfer. [[PUB](https://aclanthology.org/2025.acl-long.1570/)]
+- Recurrent Knowledge Identification and Fusion for Language Model Continual Learning. [[PUB](https://aclanthology.org/2025.acl-long.1328/)]
+- Towards Robust Sentiment Analysis of Temporally-Sensitive Policy-Related Online Text. [[PUB](https://aclanthology.org/2025.acl-srw.70/)]
 - Towards Robust and Efficient Federated Low-Rank Adaptation with Heterogeneous Clients. [[PUB](https://aclanthology.org/2025.acl-long.19/)]
 - FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Large Language Models. [[PUB](https://aclanthology.org/2025.acl-long.67/)]
 
@@ -3998,8 +4301,23 @@ Federated Learning papers accepted by top AI and NLP conference and journal, inc
 - Unraveling LoRA Interference: Orthogonal Subspaces for Robust Model Merging. [[PUB](https://aclanthology.org/2025.acl-long.1284/)]
 - UQ-Merge: Uncertainty Guided Multimodal Large Language Model Merging. [[PUB](https://aclanthology.org/2025.findings-acl.73/)]
 
+#### NAACL
+
+- A Federated Framework for LLM-based Recommendation. [[PUB](https://aclanthology.org/2025.findings-naacl.155/)] [[CODE](https://github.com/polaris-jz/fellrec)]
+- FedSpaLLM: Federated Pruning of Large Language Models. [[PUB](https://aclanthology.org/2025.naacl-long.424/)]
+- Privacy-Preserving Federated Learning for Hate Speech Detection. [[PUB](https://aclanthology.org/2025.naacl-srw.13/)]
+- Towards Federated Low-Rank Adaptation of Language Models with Rank Heterogeneity. [[PUB](https://aclanthology.org/2025.naacl-short.30/)]
+- AdaMergeX: Cross-Lingual Transfer with Large Language Models via Adaptive Adapter Merging. [[PUB](https://aclanthology.org/2025.naacl-long.493/)] [[CODE](https://github.com/damo-nlp-sg/adamergex)]
+- Breaking Boundaries: Investigating the Effects of Model Editing on Cross-linguistic Performance. [[PUB](https://aclanthology.org/2025.naacl-industry.17/)]
+- Can Large Language Models Invent Algorithms to Improve Themselves?: Algorithm Discovery for Recursive Self-Improvement through Reinforcement Learning. [[PUB](https://aclanthology.org/2025.naacl-long.519/)]
+- Dynamic Fisher-weighted Model Merging via Bayesian Optimization. [[PUB](https://aclanthology.org/2025.naacl-long.254/)]
+- MergeME: Model Merging Techniques for Homogeneous and Heterogeneous MoEs. [[PUB](https://aclanthology.org/2025.naacl-long.117/)]
+- SLIM: Let LLM Learn More and Forget Less with Soft LoRA and Identity Mixture. [[PUB](https://aclanthology.org/2025.naacl-long.246/)]
+- STAR: Spectral Truncation and Rescale for Model Merging. [[PUB](https://aclanthology.org/2025.naacl-short.42/)] [[CODE](https://github.com/IBM/STAR)]
+
 #### COLING
 
+- LoRA Soups: Merging LoRAs for Practical Skill Composition Tasks. [[PUB](https://aclanthology.org/2025.coling-industry.55/)] [[CODE](https://github.com/aksh555/lora-soups)]
 - Gradient Inversion Attack in Federated Learning: Exposing Text Data through Discrete Optimization. [[PUB](https://aclanthology.org/2025.coling-main.176/)]
 - FedMKT: Federated Mutual Knowledge Transfer for Large and Small Language Models. [[PUB](https://aclanthology.org/2025.coling-main.17/)]
 - Federated Incremental Named Entity Recognition. [[PUB](https://aclanthology.org/2025.coling-main.13/)]
@@ -4013,6 +4331,8 @@ Federated Learning papers accepted by top AI and NLP conference and journal, inc
 
 #### EMNLP
 
+- KnowledgeSG: Privacy-Preserving Synthetic Text Generation with Knowledge Distillation from Server. [[PUB](https://aclanthology.org/2024.emnlp-main.438/)] [[CODE](https://github.com/wwh0411/KnowledgeSG)]
+- Seeing the Forest through the Trees: Data Leakage from Partial Transformer Gradients. [[PUB](https://aclanthology.org/2024.emnlp-main.275/)] [[CODE](https://github.com/weijun-l/partial-gradients-leakage)]
 - A Hassle-free Algorithm for Strong Differential Privacy in Federated Learning Systems. [[PUB](https://aclanthology.org/2024.emnlp-industry.64/)]
 - Safely Learning with Private Data: A Federated Learning Framework for Large Language Model. [[PUB](https://aclanthology.org/2024.emnlp-main.303)]
 - FEDKIM: Adaptive Federated Knowledge Injection into Medical Foundation Models. [[PUB](https://aclanthology.org/2024.emnlp-main.464)]
@@ -4045,6 +4365,10 @@ Federated Learning papers accepted by top AI and NLP conference and journal, inc
 
 #### ACL
 
+- BioMistral: A Collection of Open-Source Pretrained Large Language Models for Medical Domains. [[PUB](https://aclanthology.org/2024.findings-acl.348/)] [[CODE](https://github.com/biomistral/biomistral)]
+- Disperse-Then-Merge: Pushing the Limits of Instruction Tuning via Alignment Tax Reduction. [[PUB](https://aclanthology.org/2024.findings-acl.175/)] [[CODE](https://github.com/TingchenFu/ACL24-ExpertFusion)]
+- Knowledge Fusion By Evolving Weights of Language Models. [[PUB](https://aclanthology.org/2024.findings-acl.698/)] [[CODE](https://github.com/duguodong7/model-evolution)]
+- XFT: Unlocking the Power of Code Instruction Tuning by Simply Merging Upcycled Mixture-of-Experts. [[PUB](https://aclanthology.org/2024.acl-long.699/)] [[CODE](https://github.com/ise-uiuc/xft)]
 - Fair Federated Learning with Biased Vision-Language Models. [[PUB](https://aclanthology.org/2024.findings-acl.595/)]
 - Blinded by Generated Contexts: How Language Models Merge Generated and Retrieved Contexts When Knowledge Conflicts?. [[PUB](https://doi.org/10.18653/v1/2024.acl-long.337)]
 - Here&apos;s a Free Lunch: Sanitizing Backdoored Models with Model Merge. [[PUB](https://doi.org/10.18653/v1/2024.findings-acl.894)]
@@ -4078,6 +4402,7 @@ Federated Learning papers accepted by top AI and NLP conference and journal, inc
 
 #### ACL
 
+- Parameter-Efficient Fine-Tuning without Introducing New Latency. [[PUB](https://aclanthology.org/2023.acl-long.233/)]
 - Federated Learning for Semantic Parsing: Task Formulation, Evaluation Setup, New Algorithms. [[PUB](https://aclanthology.org/2023.acl-long.678/)] [[PDF](https://arxiv.org/abs/2305.17221)] [[CODE](https://github.com/osu-nlp-group/fl4semanticparsing)]
 - FEDLEGAL: The First Real-World Federated Learning Benchmark for Legal NLP. [[PUB](https://aclanthology.org/2023.acl-long.193/)] [[CODE](https://github.com/SMILELab-FL/FedLegal)]
 - Client-Customized Adaptation for Parameter-Efficient Federated Learning. [[PUB](https://doi.org/10.18653/v1/2023.findings-acl.75)]
@@ -4230,6 +4555,7 @@ Federated Learning papers accepted by top Information Retrieval conference and j
 
 #### SIGIR
 
+- Training-free Periodic Interest Augmentation in Incremental Recommendation. [[PUB](https://doi.org/10.1145/3726302.3730258)]
 - FedCIA: Federated Collaborative Information Aggregation for Privacy-Preserving Recommendation. [[PUB](https://dl.acm.org/doi/10.1145/3726302.3729977)] [[CODE](https://github.com/Mingzhe-Han/FedCIA)]
 - NodeRec+: A Lightweight Framework for Federated Recommender Systems. [[PUB](https://dl.acm.org/doi/10.1145/3726302.3730138)] [[CODE](https://github.com/SEDIMARK-UCD/noderec)]
 - Unlearning for Federated Online Learning to Rank: A Reproducibility Study. [[PUB](https://dl.acm.org/doi/10.1145/3726302.3730336)] [[CODE](https://github.com/Iris1026/Unlearning-for-FOLTR.git)]
@@ -4394,6 +4720,9 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### ICDE
 
+- Large-Scale Private Computation for Real-World Applications via Trusted Hardware and Obliviousness. [[PUB](https://doi.org/10.1109/ICDE65448.2025.00336)]
+- Learnable Sparse Customization in Heterogeneous Edge Computing. [[PUB](https://doi.org/10.1109/ICDE65448.2025.00012)] [[CODE](https://github.com/sunnyxuejj/FedLPS-main)]
+- Towards Learning on Vertically Partitioned Data with Distributed Differential Privacy. [[PUB](https://doi.org/10.1109/ICDE65448.2025.00161)]
 - A Bargaining-Based Approach for Feature Trading in Vertical Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/11113094)]
 - pFSSL-D: Generalization Meets Personalization in Dual-Phase Federated Semi-Supervised Learning. [[PUB](https://ieeexplore.ieee.org/document/11113223)]
 - FedEcover: Fast and Stable Converging Model-Heterogeneous Federated Learning with Efficient-Coverage Submodel Extraction. [[PUB](https://ieeexplore.ieee.org/document/11113012)]
@@ -4410,6 +4739,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### ICDE
 
+- Model Trip: Enhancing Privacy and Fairness in Model Fusion Across Multi-Federations for Trustworthy Global Healthcare. [[PUB](https://doi.org/10.1109/ICDE60146.2024.00177)]
 - FedMix: Boosting with Data Mixture for Vertical Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10597834)]
 - FedCross: Towards Accurate Federated Learning via Multi-Model Cross-Aggregation. [[PUB](https://ieeexplore.ieee.org/document/10597740)]
 - Clients Help Clients: Alternating Collaboration for Semi-Supervised Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10598007)]
@@ -4451,6 +4781,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### ICDE
 
+- Amalur: Data Integration Meets Machine Learning. [[PUB](https://doi.org/10.1109/ICDE55515.2023.00301)]
+- KVSAgg: Secure Aggregation of Distributed Key-Value Sets. [[PUB](https://doi.org/10.1109/ICDE55515.2023.00139)]
 - Enhancing Decentralized Federated Learning for Non-IID Data on Heterogeneous Devices. [[PUB](https://ieeexplore.ieee.org/document/10184749)]
 - Dynamic Activation of Clients and Parameters for Federated Learning over Heterogeneous Graphs. [[PUB](https://ieeexplore.ieee.org/document/10184557)] [[CODE](https://github.com/dongzizhu/FedDA)]
 - FedKNOW: Federated Continual Learning with Signature Task Knowledge Integration at Edge. [[PUB](https://ieeexplore.ieee.org/document/10184531)] [[PDF](https://arxiv.org/abs/2212.01738)]
@@ -4463,6 +4795,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### VLDB
 
+- Secure and Verifiable Data Collaboration with Low-Cost Zero-Knowledge Proofs. [[PUB](https://www.vldb.org/pvldb/vol17/p2321-xiao.pdf)]
 - FedGTA: Topology-aware Averaging for Federated Graph Learning. [[PUB](https://www.vldb.org/pvldb/vol17/p41-li.pdf)] [[CODE](https://github.com/xkLi-Allen/FedGTA)]
 - FS-Real: A Real-World Cross-Device Federated Learning Platform. [[PUB](https://www.vldb.org/pvldb/vol16/p4046-chen.pdf)] [[PDF](https://arxiv.org/abs/2303.13363)] [[CODE](https://github.com/alibaba/FederatedScope/tree/FSreal)]
 - Federated Calibration and Evaluation of Binary Classifiers. [[PUB](https://www.vldb.org/pvldb/vol16/p3253-cormode.pdf)] [[PDF](https://arxiv.org/abs/2210.12526)] [[CODE](https://figshare.com/s/607998e479b0778645f6)]
@@ -4622,6 +4955,9 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### INFOCOM
 
+- Coherence-Aware Distributed Learning under Heterogeneous Downlink Impairments. [[PUB](https://doi.org/10.1109/INFOCOM59046.2026.11571334)]
+- Decentralized Domain Generalization with Style Sharing: Formal Model and Convergence Analysis. [[PUB](https://doi.org/10.1109/INFOCOM59046.2026.11571206)]
+- Power Control and Split Layer Co-Design for Efficient SplitFed Learning over Cell-Free Massive MIMO Networks. [[PUB](https://doi.org/10.1109/INFOCOM59046.2026.11571758)]
 - A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning. [[PUB](https://doi.org/10.1109/INFOCOM59046.2026.11571338)]
 - AHE: Adaptive Homomorphic Encryption for Customizable Privacy in Heterogeneous Federated Learning. [[PUB](https://doi.org/10.1109/INFOCOM59046.2026.11571699)]
 - Budget-Constrained Federated Bandits for Mobile Applications. [[PUB](https://doi.org/10.1109/INFOCOM59046.2026.11571300)]
@@ -4679,6 +5015,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### WWW
 
+- FeedGuard: Online Critic-Guided Reinforcement Learning with Privacy-Preserving Feedback for Recommendation. [[PUB](https://doi.org/10.1145/3774904.3792155)]
+- VC-Soup: Value-Consistency Guided Multi-Value Alignment for Large Language Models. [[PUB](https://doi.org/10.1145/3774904.3793058)]
 - Beyond Class Boundaries: Federated Visual Primitive Sharing with Text-Guided Adaptation. [[PUB](https://doi.org/10.1145/3774904.3792321)]
 - Beyond Denial-of-Service: The Puppeteer&apos;s Attack for Fine-Grained Control in Ranking-Based Federated Learning. [[PUB](https://doi.org/10.1145/3774904.3792604)]
 - C2-SFL: Class-Balanced and Cost-Aware Split Federated Learning for Mobile Edge Computing. [[PUB](https://doi.org/10.1145/3774904.3792897)]
@@ -4781,6 +5119,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### WWW
 
+- Beyond the Crawl: Unmasking Browser Fingerprinting in Real User Interactions. [[PUB](https://doi.org/10.1145/3696410.3714871)] [[CODE](https://github.com/spalabucr/beyond-the-crawl)]
+- On-device Content-based Recommendation with Single-shot Embedding Pruning: A Cooperative Game Perspective. [[PUB](https://doi.org/10.1145/3696410.3714921)] [[CODE](https://github.com/chenxing1999/shaver)]
 - Dynamic Graph Unlearning: A General and Efficient Post-Processing Method via Gradient Transformation. [[PUB](https://doi.org/10.1145/3696410.3714911)]
 - Empowering Federated Graph Rationale Learning with Latent Environments. [[PUB](https://doi.org/10.1145/3696410.3714929)] [[CODE](https://github.com/yuelinan/Codes-of-EaDA)]
 - Aegis: Post-Training Attribute Unlearning in Federated Recommender Systems against Attribute Inference Attacks. [[PUB](https://dl.acm.org/doi/10.1145/3696410.3714823)]
@@ -4826,6 +5166,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### INFOCOM
 
+- Taming Subnet-Drift in D2D-Enabled Fog Learning: A Hierarchical Gradient Tracking Approach. [[PUB](https://doi.org/10.1109/INFOCOM52122.2024.10621133)]
+- Workflow Optimization for Parallel Split Learning. [[PUB](https://doi.org/10.1109/INFOCOM52122.2024.10621348)] [[CODE](https://github.com/jtirana98/sfl-workflow-optimization)]
 - Breaking Secure Aggregation: Label Leakage from Aggregated Gradients in Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10621090)]
 - Strategic Data Revocation in Federated Unlearning. [[PUB](https://ieeexplore.ieee.org/document/10621201)]
 - FedTC: Enabling Communication-Efficient Federated Learning via Transform Coding. [[PUB](https://ieeexplore.ieee.org/document/10621176)]
@@ -4874,6 +5216,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### MobiCom
 
+- Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training. [[PUB](https://doi.org/10.1145/3636534.3695903)]
 - Federated Black-box Prompt Tuning System for Large Language Models on the Edge. [[PUB](https://dl.acm.org/doi/10.1145/3636534.3698856)]
 - Proximal Federated Learning for Body Mass Index Monitoring using Commodity WiFi. [[PUB](https://dl.acm.org/doi/10.1145/3636534.3694735)]
 - ParallelSFL: A Novel Split Federated Learning Framework Tackling Heterogeneity Issues. [[PUB](https://dl.acm.org/doi/10.1145/3636534.3690665)]
@@ -4888,6 +5231,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 - dAuth: A Resilient Authentication Architecture for Federated Private Cellular Networks. [[PUB](https://doi.org/10.1145/3651890.3672263)]
 #### WWW
 
+- GraphLeak: Patient Record Leakage through Gradients with Knowledge Graph. [[PUB](https://doi.org/10.1145/3589334.3648157)] [[CODE](https://github.com/anonymous4ai/GraphLeak)]
 - Accelerating the Decentralized Federated Learning via Manipulating Edges. [[PUB](https://dl.acm.org/doi/10.1145/3589334.3645509)]
 - Prompt-enhanced Federated Content Representation Learning for Cross-domain Recommendation. [[PUB](https://dl.acm.org/doi/10.1145/3589334.3645337)] [[PDF](https://arxiv.org/abs/2401.14678)] [[CODE](https://github.com/ckano/pfcr)]
 - PAGE: Equilibrate Personalization and Generalization in Federated Learning. [[PUB](https://dl.acm.org/doi/10.1145/3589334.3645513)] [[PDF](https://arxiv.org/abs/2310.08961)] [[CODE](https://github.com/ivy-h7/PAGE)]
@@ -4929,6 +5273,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### MobiCom
 
+- Practically Adopting Human Activity Recognition. [[PUB](https://doi.org/10.1145/3570361.3613299)]
 - AutoFed: Heterogeneity-Aware Federated Multimodal Learning for Robust Autonomous Driving. [[PUB](https://dl.acm.org/doi/10.1145/3570361.3592517)] [[PDF](https://arxiv.org/abs/2302.08646)]
 - Efficient Federated Learning for Modern NLP. [[PDF](https://arxiv.org/abs/2205.10162)] [[解读](https://zhuanlan.zhihu.com/p/638270746)]
 - Federated Few-Shot Learning for Mobile NLP. [[PUB](https://doi.org/10.1145/3570361.3613277)]
@@ -4940,6 +5285,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### WWW
 
+- Beyond Fine-Tuning: Efficient and Effective Fed-Tuning for Mobile/Web Users. [[PUB](https://doi.org/10.1145/3543507.3583212)]
 - To Store or Not? Online Data Selection for Federated Learning with Limited Storage. [[PUB](https://dl.acm.org/doi/10.1145/3543507.3583426)] [[PDF](https://arxiv.org/abs/2209.00195)]
 - pFedPrompt: Learning Personalized Prompt for Vision-Language Models in Federated Learning. [[PUB](https://dl.acm.org/doi/10.1145/3543507.3583518)]
 - Quantifying and Defending against Privacy Threats on Federated Knowledge Graph Embedding. [[PUB](https://dl.acm.org/doi/10.1145/3543507.3583450)] [[PDF](https://arxiv.org/abs/2304.02932)]
@@ -4969,6 +5315,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### INFOCOM
 
+- Fast Generation-Based Gradient Leakage Attacks against Highly Compressed Gradients. [[PUB](https://doi.org/10.1109/INFOCOM53939.2023.10229091)]
+- Neural Constrained Combinatorial Bandits. [[PUB](https://doi.org/10.1109/INFOCOM53939.2023.10228958)]
 - A Hierarchical Knowledge Transfer Framework for Heterogeneous Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10228954)]
 - A Reinforcement Learning Approach for Minimizing Job Completion Time in Clustered Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10228925)]
 - Adaptive Configuration for Heterogeneous Participants in Decentralized Federated Learning. [[PUB](https://ieeexplore.ieee.org/document/10228945)] [[PDF](https://arxiv.org/abs/2212.02136)]
@@ -5187,7 +5535,28 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 <!-- END:fl-in-top-system-conference-and-journal -->
 
+### 2027
+
+#### TPDS
+
+- DeFRiS: Silo-Cooperative IoT Applications Scheduling via Decentralized Federated Reinforcement Learning. [[PUB](https://doi.org/10.1109/TPDS.2026.3752125)]
+
 ### 2026
+
+#### SOSP
+
+- Sandhi: Fine-Grained Merging for Memory Efficient Multi-Model Serving. [[PUB](https://doi.org/10.1145/3830418.3843911)]
+
+#### MLSys
+
+- FLoRIST: Singular Value Thresholding for Efficient and Accurate Federated Fine-Tuning of Large Language Models. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2026/hash/f38cb4cf9a5eaa92b3cfa481832719c6-Abstract-Conference.html)]
+- PLayer-FL: A Principled Approach to Personalized Layer-wise Cross-Silo Federated Learning. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ca0aa7883e7dff43b6d1e44bb8c75127-Abstract-Conference.html)] [[CODE](https://github.com/gaiters-aerials/player_fl)]
+- ProToken: Token-Level Attribution for Federated Large Language Models. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2026/hash/b8bf2c0dd0b48511889b7d3b2c5fc8f5-Abstract-Conference.html)]
+- DisAgg: Distributed Aggregators for Efficient Secure Aggregation. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2026/hash/5c40a52354e95a6fc701a84cdcd97bc8-Abstract-Conference.html)]
+- DreamDDP: Accelerating Low-Bandwidth Geo-Distributed LLM Training with Layer-wise Partial Synchronization. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2026/hash/f5c530d3f287c43dccfca298698e9254-Abstract-Conference.html)]
+- Shannonic: Efficient Entropy-Optimal Compression for ML Workloads. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2026/hash/96f39c8de84678cb2a908cd52bfd7819-Abstract-Conference.html)]
+- SONAR: Benchmarking Topology and Collaboration in Decentralized Learning. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2026/hash/4abf39685e89559523a4d644036fd2b3-Abstract-Conference.html)]
+- TokenWeave: Efficient Compute-Communication Overlap for Distributed LLM Inference. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2026/hash/73ba81c7b25134a559c8a9c39ec1a4c3-Abstract-Conference.html)] [[CODE](https://github.com/microsoft/tokenweave)]
 
 #### EuroSys
 
@@ -5196,6 +5565,9 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### TPDS
 
+- FedAD: An Adaptive Block Dropping Approach for Federated Learning on Resource-Constrained Devices. [[PUB](https://doi.org/10.1109/TPDS.2026.3733479)]
+- Fed-Grow: Federating to Grow Transformers for Resource-Constrained Users Without Model Sharing. [[PUB](https://doi.org/10.1109/TPDS.2026.3666309)]
+- G-Merging: Merging Models Within $\mathcal {O}(1)$ Memory Cost via Gossip Approach. [[PUB](https://doi.org/10.1109/TPDS.2026.3743896)]
 - A Bio-Inspired Hierarchical Federated Learning Framework With Joint Computing Communication Control Optimization for Green UAV Inspection. [[PUB](https://doi.org/10.1109/TPDS.2026.3725247)]
 - Ampere: Communication-Efficient and High-Accuracy Split Federated Learning. [[PUB](https://doi.org/10.1109/TPDS.2026.3729156)]
 - Decentralized Federated Learning With Period Gradient Tracking Over Time-Varying Networks. [[PUB](https://doi.org/10.1109/TPDS.2026.3685244)]
@@ -5214,8 +5586,16 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 - Edge-End Heterogeneous Collaborative Learning by Prototype Selection and Edge Association. [[PUB](https://doi.org/10.1109/TPDS.2026.3678282)]
 - EdgeDup: Popularity-Aware Communication-Efficient Decentralized Edge Data Deduplication. [[PUB](https://doi.org/10.1109/TPDS.2025.3638945)]
 
+#### DAC
+
+- RTFL: Energy-Aware Federated Learning for AIoT Design Via Adaptive Quantization-based Multi-Agent Scheduling. [[PUB](https://doi.org/10.1145/3770743.3804243)]
+- Towards Fast and Robust Split Federated Learning over Satellite-Based Computing Networks. [[PUB](https://doi.org/10.1145/3770743.3804080)]
+- Pegasus: Personalized and Communication-Efficient Mixture-of-Experts System for Distributed Edge LLM Inference. [[PUB](https://doi.org/10.1145/3770743.3804242)]
+
 #### TCAD
 
+- HST-MoE: Hierarchical Soft-Training for Multiexpert Federated Learning. [[PUB](https://doi.org/10.1109/TCAD.2026.3674445)]
+- Learning-Driven Hierarchical Particle Swarm Optimization Framework for Power Delivery Network Synthesis. [[PUB](https://doi.org/10.1109/TCAD.2025.3644281)]
 - An Elastic Federated Learning Collaboration Framework for Computing-Constrained IoT. [[PUB](https://doi.org/10.1109/TCAD.2025.3593436)]
 - FedMT: Multitask Federated Learning With Competitive GPU Resource Sharing. [[PUB](https://doi.org/10.1109/TCAD.2025.3600367)]
 
@@ -5236,6 +5616,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### MLSys
 
+- Self-Data Distillation for Recovering Quality in Pruned Large Language Models. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2025/hash/af2d9fb5bcee19ef2dfa70d843520c97-Abstract-Conference.html)]
 - FedProphet: Memory-Efficient Federated Adversarial Training via Robust and Consistent Cascade Learning. [[PUB](https://openreview.net/forum?id=NnmqHLjf0Y)]
 - FLStore: Efficient Federated Learning Storage for non-training workloads. [[PUB](https://openreview.net/forum?id=OSmHZYq9Ez)]
 - Photon: Federated LLM Pre-Training. [[PUB](https://openreview.net/forum?id=AQgYcfg5EI)]
@@ -5243,6 +5624,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### DAC
 
+- Ares: High Performance Near-Storage Accelerator for FHE-based Private Set Intersection. [[PUB](https://doi.org/10.1109/DAC63849.2025.11133120)]
+- ChipAlign: Instruction Alignment in Large Language Models for Chip Design via Geodesic Interpolation. [[PUB](https://doi.org/10.1109/DAC63849.2025.11132537)]
 - PracMHBench: Re-evaluating Model-Heterogeneous Federated Learning Based on Practical Edge Device Constraints. [[PUB](https://ieeexplore.ieee.org/document/11132995)]
 - MMDFL: Multi-Model-based Decentralized Federated Learning for Resource-Constrained AIoT Systems. [[PUB](https://ieeexplore.ieee.org/document/11133116/)]
 - Resilient Federated Learning on Embedded Devices with Constrained Network Connectivity. [[PUB](https://ieeexplore.ieee.org/document/11133269/)]
@@ -5263,6 +5646,11 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### TPDS
 
+- A Collaborative Service Composition Approach Considering Providers' Self-Interest and Minimal Service Sharing. [[PUB](https://doi.org/10.1109/tpds.2025.3534283)]
+- A Comparative Study of Sampling Methods With Cross-Validation in the FedHome Framework. [[PUB](https://doi.org/10.1109/tpds.2025.3526238)]
+- Co-Designing Transformer Architectures for Distributed Inference With Low Communication. [[PUB](https://doi.org/10.1109/tpds.2024.3521582)]
+- Securing Distributed SGD Against Gradient Leakage Threats. [[PUB](https://doi.org/10.1109/TPDS.2023.3273490)] [[CODE](https://github.com/git-disl/fed-alphacdp)]
+- Shuffle Differential Private Data Aggregation for Random Population. [[PUB](https://doi.org/10.1109/TPDS.2023.3247541)]
 - An Efficient Speculative Federated Tree Learning System With a Lightweight NN-Based Predictor. [[PUB](https://doi.org/10.1109/TPDS.2025.3581295)]
 - AsyncFedGAN: An Efficient and Staleness-Aware Asynchronous Federated Learning Framework for Generative Adversarial Networks. [[PUB](https://doi.org/10.1109/tpds.2024.3521016)]
 - Boosting Resource-Constrained Federated Learning Systems With Guessed Updates. [[PUB](https://doi.org/10.1109/TPDS.2025.3578522)]
@@ -5338,6 +5726,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### TPDS
 
+- OCTOPUS: Overcoming Performance and Privatization Bottlenecks in Distributed Learning. [[PUB](https://doi.org/10.1109/TPDS.2022.3157258)]
+- SaPus: Self-Adaptive Parameter Update Strategy for DNN Training on Multi-GPU Clusters. [[PUB](https://doi.org/10.1109/TPDS.2021.3118609)]
 - Breaking the Memory Wall for Heterogeneous Federated Learning via Model Splitting. [[PUB](https://ieeexplore.ieee.org/document/10716559)]
 - SR-FDIL: Synergistic Replay for Federated Domain-Incremental Learning. [[PUB](https://ieeexplore.ieee.org/document/10620614)]
 - FedVeca: Federated Vectorized Averaging on Non-IID Data With Adaptive Bi-Directional Global Objective. [[PUB](https://ieeexplore.ieee.org/document/10664503)]
@@ -5372,6 +5762,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### TC
 
+- A Secure and Decentralized DLaaS Platform for Edge Resource Scheduling Against Adversarial Attacks. [[PUB](https://doi.org/10.1109/TC.2021.3074806)]
+- Distributed Learning for Large-Scale Models at Edge With Privacy Protection. [[PUB](https://doi.org/10.1109/TC.2024.3352814)]
 - BSR-FL: An Efficient Byzantine-Robust Privacy-Preserving Federated Learning Framework. [[PUB](https://ieeexplore.ieee.org/document/10536902)]
 - User-Distribution-Aware Federated Learning for Efficient Communication and Fast Inference. [[PUB](https://ieeexplore.ieee.org/document/10308406)]
 - FedRFQ: Prototype-Based Federated Learning With Reduced Redundancy, Minimal Failure, and Enhanced Quality. [[PUB](https://ieeexplore.ieee.org/document/10398600)] [[PDF](https://arxiv.org/abs/2401.07558)]
@@ -5390,6 +5782,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 - Shoggoth: Towards Efficient Edge-Cloud Collaborative Real-Time Video Inference via Adaptive Online Learning. [[PUB](https://doi.org/10.1109/DAC56929.2023.10247821)]
 #### EuroSys
 
+- Distributed Training for Speech Recognition using Local Knowledge Aggregation and Knowledge Distillation in Heterogeneous Systems. [[PUB](https://doi.org/10.1145/3578356.3592591)]
 - REFL: Resource-Efficient Federated Learning. [[PUB](https://dl.acm.org/doi/10.1145/3552326.3567485)] [[PDF](https://arxiv.org/abs/2111.01108)] [[CODE](https://github.com/ahmedcs/refl)]
 - A First Look at the Impact of Distillation Hyper-Parameters in Federated Knowledge Distillation. [[PUB](https://doi.org/10.1145/3578356.3592590)]
 - Can Fair Federated Learning Reduce the need for Personalisation?. [[PUB](https://doi.org/10.1145/3578356.3592592)]
@@ -5407,6 +5800,7 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### MLSys
 
+- PyTorch RPC: Distributed Deep Learning Built on Tensor-Optimized Remote Procedure Calls. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2023/hash/47d096470b10eba0c1805697c4445101-Abstract-mlsys2023.html)]
 - FedTree: A Federated Learning System For Trees. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2023/hash/3430e7055936cb8e26451ed49fce84a6-Abstract-mlsys2023.html)] [[CODE](https://github.com/Xtra-Computing/FedTree)]
 - FLINT: A Platform for Federated Learning Integration. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2023/hash/d3313de3f431fd64513431c4326d237c-Abstract-mlsys2023.html)] [[PDF](https://arxiv.org/abs/2302.12862)]
 - On Noisy Evaluation in Federated Hyperparameter Tuning. [[PUB](https://proceedings.mlsys.org/paper_files/paper/2023/hash/294f82c43d69f66c04440cbb2740e52d-Abstract-mlsys2023.html)] [[PDF](https://arxiv.org/abs/2212.08930)] [[CODE](https://github.com/imkevinkuo/noisy-eval-in-fl)]
@@ -5435,6 +5829,8 @@ Federated Learning papers accepted by top Database conference and journal, inclu
 
 #### TPDS
 
+- Guest Editorial. [[PUB](https://doi.org/10.1109/TPDS.2020.3047357)]
+- Privacy-Preserving Computation Offloading for Parallel Deep Neural Networks Training. [[PUB](https://doi.org/10.1109/TPDS.2020.3040734)]
 - CHEESE: Distributed Clustering-Based Hybrid Federated Split Learning Over Edge Networks. [[PUB](https://ieeexplore.ieee.org/document/10274134)]
 - Hierarchical Federated Learning With Momentum Acceleration in Multi-Tier Networks. [[PUB](https://ieeexplore.ieee.org/document/10180030)] [[PDF](https://arxiv.org/abs/2210.14560)]
 - Dap-FL: Federated Learning Flourishes by Adaptive Tuning and Secure Aggregation. [[PUB](https://ieeexplore.ieee.org/document/10103633)] [[PDF](https://arxiv.org/abs/2206.03623)] [[CODE](https://github.com/XDUJiaweiChen/Dap-FL)]
@@ -6291,6 +6687,7 @@ This section partially refers to [The Federated Learning Portal](https://federat
 
  ![](https://img.shields.io/github/last-commit/youngfish42/Awesome-FL)
 
+- 2026/12/19 - supplement **364** historical and recent papers from [FL-Papers.md](https://github.com/youngfish42/FL-paper-update-tracker/), covering AI (74), ML (106), NLP (80), System (34), CV (29), Network (15), Secure (15), DB (7), DM (3), and IR (1), including IJCAI 2026, EMNLP 2026, USENIX Security 2026, MLSys/DAC/SOSP 2026, and TPDS 2027.
 - 2026/10/17 - supplement **455** historical and recent papers from [FL-Papers.md](https://github.com/youngfish42/FL-paper-update-tracker/), covering ML (205), CV (86), Network (58), DM (35), NLP (32), System (15), DB (12), IR (8), and Secure (4), including ICLR 2026, NeurIPS 2025, CVPR 2026, KDD 2026, ACL 2026, and INFOCOM 2026.
 - 2026/05/20 - major update: supplement **976** historical and recent papers from [FL-Papers.md](https://github.com/youngfish42/FL-paper-update-tracker/), covering AI (AAAI, AISTATS, IJCAI, ALT, AI), ML (NeurIPS, ICML, ICLR, JMLR, COLT, UAI, TPAMI), DM (KDD, WSDM), Secure (S&P, CCS, NDSS, USENIX Security), CV (CVPR, ICCV, ECCV, MM, IJCV), NLP (ACL, EMNLP, NAACL, COLING), IR (SIGIR), DB (SIGMOD, VLDB, ICDE), Network (INFOCOM, MobiCom, NSDI, SIGCOMM, WWW), System (MLSys, EuroSys, OSDI, SOSP, TC, TPDS, TCAD, DAC, TOS, ISCA), and Others (ICSE, STOC). Also added **88** missing CODE links and updated **13** mismatched CODE links based on FL-Papers.md.
 - 2026/05/12 - add AAAI, AI, ML, KDD, TPAMI, NDSS, WWW, EUROSYS, TPDS, TCAD, TC 2026 AND JMLR, CCS, USENIX Security, MM, EMNLP, SIGMOD, MOBICOM, MLSYS,  2025 papers
